@@ -1,0 +1,41 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-dotenv==1.0.0
+pydantic[email]==2.5.0
+azure-ai-projects==1.0.0
+azure-identity==1.15.0
+pydantic-settings==2.2.1
+psutil==7.1.0
+gunicorn==23.0.0
+
+
+azure-search-documents==11.4.0
+openai==2.3.0
+streamlit==1.50.0
+filelock==3.20.0
+sqlalchemy==2.0.23
+pyodbc==5.0.1
+mysql-connector-python==9.1.0
+pytest==8.3.3
+redis==5.0.1
+httpx==0.25.2
+
+
+python-multipart==0.0.12
+msal==1.31.0
+requests==2.32.3
+azure-ai-formrecognizer==3.3.3
+azure-core==1.36.0
+azure-ai-documentintelligence==1.0.2
+
+# Lakehouse Excel Tracker Dependencies
+pandas==2.2.0
+openpyxl==3.1.2
+azure-storage-file-datalake==12.14.0
+
+# Scheduled task dependencies
+apscheduler==3.10.4
+
+# Fuzzy matching for program names
+rapidfuzz==3.6.1
+ 

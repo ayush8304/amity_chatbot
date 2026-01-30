@@ -1,0 +1,315 @@
+# =====================================================
+# FASTAPI + STREAMLIT DEPLOYMENT (PRODUCTION)
+# =====================================================
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: $SERVICE_NAME-$BRANCH_NAME
+  namespace: $NAMESPACE
+spec:
+  replicas: 4
+  selector:
+    matchLabels:
+      app: $SERVICE_NAME-$BRANCH_NAME
+      env: $BRANCH_NAME
+
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+
+  template:
+    metadata:
+      labels:
+        app: $SERVICE_NAME-$BRANCH_NAME
+        env: $BRANCH_NAME
+
+    spec:
+      terminationGracePeriodSeconds: 60
+
+      nodeSelector:
+        kubernetes.io/os: linux
+        kubernetes.io/arch: amd64
+        kubernetes.azure.com/agentpool: chatbot
+
+      tolerations:
+        - key: "amity"
+          operator: "Equal"
+          value: "chatbot"
+          effect: "NoExecute"
+
+      affinity:
+        podAntiAffinity:
+          preferredDuringSchedulingIgnoredDuringExecution:
+            - weight: 100
+              podAffinityTerm:
+                labelSelector:
+                  matchLabels:
+                    app: $SERVICE_NAME-$BRANCH_NAME
+                topologyKey: kubernetes.io/hostname
+
+      containers:
+        - name: $SERVICE_NAME-$BRANCH_NAME
+          image: $IMAGE
+          imagePullPolicy: Always
+
+          ports:
+            - containerPort: 8080
+              name: api-port
+            - containerPort: 8501
+              name: frontend-port
+
+          resources:
+            requests:
+              cpu: "750m"
+              memory: "3Gi"
+            limits:
+              cpu: "2"
+              memory: "6Gi"
+
+          envFrom:
+            - secretRef:
+                name: amity-secret
+
+          # -----------------------
+          # HEALTH CHECKS
+          # -----------------------
+          startupProbe:
+            httpGet:
+              path: /health
+              port: 8080
+            failureThreshold: 30
+            periodSeconds: 5
+
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8080
+            initialDelaySeconds: 15
+            periodSeconds: 10
+            timeoutSeconds: 5
+            failureThreshold: 3
+
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8080
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            timeoutSeconds: 5
+            failureThreshold: 5
+
+---
+# =====================================================
+# POD DISRUPTION BUDGET
+# =====================================================
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: $SERVICE_NAME-$BRANCH_NAME-pdb
+  namespace: $NAMESPACE
+spec:
+  minAvailable: 70%
+  selector:
+    matchLabels:
+      app: $SERVICE_NAME-$BRANCH_NAME
+
+---
+# =====================================================
+# HPA (OPTIMIZED)
+# =====================================================
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: $SERVICE_NAME-$BRANCH_NAME-hpa
+  namespace: $NAMESPACE
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: $SERVICE_NAME-$BRANCH_NAME
+
+  minReplicas: 4
+  maxReplicas: 30
+
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 65
+
+  behavior:
+    scaleUp:
+      stabilizationWindowSeconds: 20
+      policies:
+        - type: Percent
+          value: 60
+          periodSeconds: 30
+        - type: Pods
+          value: 4
+          periodSeconds: 30
+      selectPolicy: Max
+
+    scaleDown:
+      stabilizationWindowSeconds: 180
+      policies:
+        - type: Percent
+          value: 25
+          periodSeconds: 60
+      selectPolicy: Min
+
+---
+# =====================================================
+# FASTAPI SERVICE
+# =====================================================
+apiVersion: v1
+kind: Service
+metadata:
+  name: $SERVICE_NAME-$BRANCH_NAME
+  namespace: $NAMESPACE
+spec:
+  selector:
+    app: $SERVICE_NAME-$BRANCH_NAME
+    env: $BRANCH_NAME
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8080
+
+---
+# =====================================================
+# STREAMLIT SERVICE
+# =====================================================
+apiVersion: v1
+kind: Service
+metadata:
+  name: $SERVICE_NAME-frontend-$BRANCH_NAME
+  namespace: $NAMESPACE
+spec:
+  selector:
+    app: $SERVICE_NAME-$BRANCH_NAME
+    env: $BRANCH_NAME
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8501
+
+---
+# =====================================================
+# CERTIFICATE — FASTAPI
+# =====================================================
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: chat-api-amity-edu-cert
+  namespace: $NAMESPACE
+spec:
+  secretName: chat-api-amity-edu-cert-secret
+  issuerRef:
+    name: letsencrypt-provider-production
+    kind: ClusterIssuer
+  commonName: chat-api.amity.edu
+  dnsNames:
+    - chat-api.amity.edu
+
+---
+# =====================================================
+# INGRESS — FASTAPI
+# =====================================================
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: chat-api-amity-edu-ingress
+  namespace: $NAMESPACE
+  annotations:
+    kubernetes.io/ingress.class: nginx
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+    nginx.ingress.kubernetes.io/proxy-body-size: "1200m"
+    nginx.ingress.kubernetes.io/enable-cors: "true"
+
+    # TIMEOUT FIXES
+    nginx.ingress.kubernetes.io/proxy-connect-timeout: "30"
+    nginx.ingress.kubernetes.io/proxy-send-timeout: "300"
+    nginx.ingress.kubernetes.io/proxy-read-timeout: "300"
+    nginx.ingress.kubernetes.io/send-timeout: "300"
+
+    # PERFORMANCE
+    nginx.ingress.kubernetes.io/keep-alive: "75"
+    nginx.ingress.kubernetes.io/upstream-keepalive-timeout: "120"
+    nginx.ingress.kubernetes.io/proxy-next-upstream: "error timeout http_502 http_503 http_504"
+
+    external-dns.alpha.kubernetes.io/hostname: chat-api.amity.edu
+
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts:
+        - chat-api.amity.edu
+      secretName: chat-api-amity-edu-cert-secret
+
+  rules:
+    - host: chat-api.amity.edu
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: $SERVICE_NAME-$BRANCH_NAME
+                port:
+                  number: 80
+
+---
+# =====================================================
+# CERTIFICATE — STREAMLIT
+# =====================================================
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: chat-frontend-amity-edu-cert
+  namespace: $NAMESPACE
+spec:
+  secretName: chat-frontend-amity-edu-cert-secret
+  issuerRef:
+    name: letsencrypt-provider-production
+    kind: ClusterIssuer
+  commonName: chat.amity.edu
+  dnsNames:
+    - chat.amity.edu
+
+---
+# =====================================================
+# INGRESS — STREAMLIT
+# =====================================================
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: chat-frontend-amity-edu-ingress
+  namespace: $NAMESPACE
+  annotations:
+    kubernetes.io/ingress.class: nginx
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+    nginx.ingress.kubernetes.io/proxy-body-size: "1200m"
+    external-dns.alpha.kubernetes.io/hostname: chat.amity.edu
+
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts:
+        - chat.amity.edu
+      secretName: chat-frontend-amity-edu-cert-secret
+
+  rules:
+    - host: chat.amity.edu
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: $SERVICE_NAME-frontend-$BRANCH_NAME
+                port:
+                  number: 80

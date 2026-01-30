@@ -1,0 +1,2652 @@
+{
+  "last_updated": "2025-12-31T02:00:10.751939",
+  "total_program_count": 574,
+  "version": "2.0",
+  "description": "Categorized program names with search keywords for efficient LLM pre-filtering",
+  "usage_instructions": {
+    "how_it_works": "Match user query keywords against category keywords to filter relevant programs before LLM call",
+    "expected_reduction": "From 619 programs to typically 20-50 relevant programs (90%+ token reduction)",
+    "fallback": "If no category matches, return top 30 most common programs or all programs"
+  },
+  "categories": {
+    "postgraduate": {
+      "display_name": "Postgraduate Programs (Masters, MBA, M.Tech, Ph.D.)",
+      "keywords": [
+        "pg",
+        "postgraduate",
+        "post graduate",
+        "postgraduation",
+        "post graduation",
+        "masters",
+        "master",
+        "masters program",
+        "masters degree",
+        "higher studies",
+        "after btech",
+        "after graduation",
+        "pg options",
+        "pg courses",
+        "pg programs"
+      ],
+      "programs": [
+        "M.Tech (AE)",
+        "M.Tech (AI)",
+        "M.Tech (Avionics)",
+        "M.Tech. (CS&E)",
+        "M.Tech. (Cyber Sec.)",
+        "M.Tech. (Data Sc)",
+        "M.Tech. (Defence Tech)",
+        "M.Tech. (EST)",
+        "M.Tech. (EVT)",
+        "M.Tech. (EVT) for WP",
+        "M.Tech. (Environ Engg)",
+        "M.Tech. (Food Tech)",
+        "M.Tech. (S T & In)",
+        "M.Tech. (VLSI)",
+        "M.Tech. (WT&M)",
+        "M.Tech.(Struc Engg)",
+        "MBA",
+        "MBA (A&FB)",
+        "MBA (BA)",
+        "MBA (BFS&I)",
+        "MBA (BIDA)",
+        "MBA (Digital Marketing)",
+        "MBA (Entrep)",
+        "MBA (FM)",
+        "MBA (Fin)",
+        "MBA (HM)",
+        "MBA (HR)",
+        "MBA (IB)",
+        "MBA (IBAI)",
+        "MBA (L&SCM)",
+        "MBA (M&S)",
+        "MBA (MM)",
+        "M.C.A.",
+        "M.Sc (AC)",
+        "M.Sc (AM)",
+        "M.Sc (AP)",
+        "M.Sc. (AG)",
+        "M.Sc. (AI & DA)",
+        "M.Sc. (AS)",
+        "M.Sc. (BT)",
+        "M.Sc. (Biochem)",
+        "M.Sc. (DS)",
+        "M.Sc. (EVS)",
+        "M.Sc. (F&N)",
+        "M.Sc. (FS)",
+        "M.Sc. (FT)",
+        "M.Sc. (HCI)",
+        "M.Sc. (IT)",
+        "M.Sc. (MB)",
+        "M.Sc. (Neurosc)",
+        "M.Sc. (Yoga)",
+        "M.A.",
+        "M.A. (Ap Psy)",
+        "M.A. (Bus Eco)",
+        "M.A. (Cl Psy)",
+        "M.A. (Eco)",
+        "M.A. (English)",
+        "M.A. (Hindi)",
+        "M.A. (His)",
+        "M.A. (Phil)",
+        "M.A. (Pol Sc)",
+        "M.A. (Sociology)",
+        "MA (J&MC)",
+        "M.Com",
+        "M.Com. (Fin./Mktg/HR)",
+        "LLM (BL)",
+        "LLM (CB&IL)",
+        "LLM (CL&CS)",
+        "LLM (CL)",
+        "LLM (Crim. L)",
+        "LLM (FL)",
+        "LLM (HRts)",
+        "LLM (IP)",
+        "LLM (ITEL)",
+        "M. Des. (FT)",
+        "M.I.D.",
+        "M. Pharm. (PC)",
+        "M. Pharm. (PD)",
+        "M. Pharm. (PY)"
+      ]
+    },
+    "undergraduate": {
+      "display_name": "Undergraduate Programs (Bachelors, B.Tech, BBA, B.Sc)",
+      "keywords": [
+        "ug",
+        "undergraduate",
+        "under graduate",
+        "undergraduation",
+        "under graduation",
+        "bachelors",
+        "bachelor",
+        "bachelors program",
+        "bachelors degree",
+        "ug options",
+        "ug courses",
+        "ug programs",
+        "after 12th",
+        "after class 12",
+        "after school",
+        "first degree"
+      ],
+      "programs": [
+        "B.Tech (AE)",
+        "B.Tech (AME)",
+        "B.Tech (ANE)",
+        "B.Tech (Avionics)",
+        "B.Tech (BI)",
+        "B.Tech (BT)",
+        "B.Tech (CE)",
+        "B.Tech (CSE)",
+        "B.Tech (ECE)",
+        "B.Tech (EEE)",
+        "B.Tech (IT)",
+        "B.Tech (ME)",
+        "B.Tech. (AI)",
+        "B.Tech.(Mechatronics)",
+        "BBA",
+        "BBA (AI)",
+        "BBA (DM)",
+        "BBA (IB)",
+        "BBA (IBAI)",
+        "BBA (M&S)",
+        "BBA (TM)",
+        "BBA (Healthcare Mgmt)",
+        "BCA",
+        "BCA (Hons./Hons. with Research)",
+        "BCA + MCA (Dual)",
+        "B.Sc. (AI & DS) (Hons./Hons. with Research)",
+        "B.Sc. (Biotechnology) (Hons./Hons. with Research)",
+        "B.Sc. (Chemistry) (Hons./Hons. with Research)",
+        "B.Sc. (Physics) (Engg Phy / SC Phy) (Hons./Hons. with Research)",
+        "B.Sc. (Mathematics) (Hons./Hons. with Research)",
+        "B.Sc. (Microbiology) (Hons./Hons. with Research)",
+        "B.Sc. (Psychology) (Hons./Hons. with Research)",
+        "B.Sc. (IT)",
+        "B.Sc. (Gen) (Hons./Hons. with Research)",
+        "B.A. (Applied Psychology) (Hons./Hons. with Research)",
+        "B.A. (English) (Hons./Hons. with Research)",
+        "B.A. (Economics) (Hons./Hons. with Research)",
+        "B.A. (History) (Hons./Hons. with Research)",
+        "B.A. (Political Science) (Hons./Hons. with Research)",
+        "B.A. (Sociology) (Hons./Hons. with Research)",
+        "B.A. LL.B",
+        "B.A.,LL.B (H)",
+        "BBA LL.B. (H)",
+        "B.Com. (H)",
+        "B.Com. (Hons./Hons. with Research)",
+        "B. Des. (FD)",
+        "B. Des. (ID)",
+        "B. Des. (PD)",
+        "B. Pharm.",
+        "B.Arch.",
+        "BJMC",
+        "BJMC (Hons./Hons. with Research)",
+        "B.Ed.",
+        "BHM",
+        "B.Optometry",
+        "BPT",
+        "B.Voc. (MLT)"
+      ]
+    },
+    "btech": {
+      "display_name": "B.Tech (Bachelor of Technology)",
+      "keywords": [
+        "btech",
+        "b.tech",
+        "b tech",
+        "bachelor of technology",
+        "engineering",
+        "be",
+        "b.e",
+        "bachelor of engineering"
+      ],
+      "specialization_keywords": {
+        "cse": [
+          "cse",
+          "computer science",
+          "cs",
+          "computer",
+          "software"
+        ],
+        "it": [
+          "it",
+          "information technology",
+          "info tech"
+        ],
+        "ece": [
+          "ece",
+          "electronics",
+          "communication",
+          "electronic"
+        ],
+        "eee": [
+          "eee",
+          "electrical",
+          "electric"
+        ],
+        "me": [
+          "me",
+          "mechanical",
+          "mech"
+        ],
+        "ce": [
+          "ce",
+          "civil"
+        ],
+        "ai": [
+          "ai",
+          "artificial intelligence",
+          "machine learning",
+          "ml"
+        ],
+        "data_science": [
+          "data science",
+          "ds",
+          "data",
+          "analytics"
+        ],
+        "biotechnology": [
+          "biotech",
+          "biotechnology",
+          "bt",
+          "bio tech"
+        ],
+        "aerospace": [
+          "aerospace",
+          "ae",
+          "aero",
+          "aeronautical"
+        ],
+        "automobile": [
+          "automobile",
+          "ame",
+          "automotive"
+        ],
+        "avionics": [
+          "avionics",
+          "ane"
+        ],
+        "vlsi": [
+          "vlsi",
+          "chip design"
+        ],
+        "iot": [
+          "iot",
+          "internet of things",
+          "cyber security",
+          "cybersecurity"
+        ],
+        "mechatronics": [
+          "mechatronics",
+          "robotics"
+        ],
+        "defence": [
+          "defence",
+          "defense",
+          "defence tech"
+        ],
+        "nanotechnology": [
+          "nano",
+          "nanotechnology",
+          "nst",
+          "nt"
+        ]
+      },
+      "programs": [
+        "B.Tech (AE)",
+        "B.Tech (AME)",
+        "B.Tech (AME) for WP (PT)",
+        "B.Tech (ANE)",
+        "B.Tech (Avionics)",
+        "B.Tech (BI)",
+        "B.Tech (BT)",
+        "B.Tech (BT) - Intl",
+        "B.Tech (CE)",
+        "B.Tech (CS & BS)",
+        "B.Tech (CSE)",
+        "B.Tech (CSE) - 3C",
+        "B.Tech (Defence Tech)",
+        "B.Tech (ECE)",
+        "B.Tech (EEE)",
+        "B.Tech (EL&CE)",
+        "B.Tech (FT)",
+        "B.Tech (IT)",
+        "B.Tech (International)",
+        "B.Tech (ME)",
+        "B.Tech CSE (Data Science)",
+        "B.Tech EE (VLSI Des and Tech)",
+        "B.Tech(CSE-Intl)",
+        "B.Tech. (AI)",
+        "B.Tech. (BT) - 3C",
+        "B.Tech. (CS&SS)",
+        "B.Tech.(Mechatronics)"
+      ]
+    },
+    "mtech": {
+      "display_name": "M.Tech (Master of Technology)",
+      "keywords": [
+        "mtech",
+        "m.tech",
+        "m tech",
+        "master of technology",
+        "m.e",
+        "master of engineering",
+        "pg engineering",
+        "postgraduate engineering"
+      ],
+      "specialization_keywords": {
+        "cse": [
+          "cse",
+          "computer science",
+          "cs",
+          "computer"
+        ],
+        "ai": [
+          "ai",
+          "artificial intelligence"
+        ],
+        "data_science": [
+          "data science",
+          "ds",
+          "data"
+        ],
+        "cyber_security": [
+          "cyber security",
+          "cybersecurity",
+          "cyber sec"
+        ],
+        "vlsi": [
+          "vlsi",
+          "chip"
+        ],
+        "aerospace": [
+          "aerospace",
+          "ae",
+          "aero"
+        ],
+        "avionics": [
+          "avionics"
+        ],
+        "automobile": [
+          "automobile",
+          "automotive"
+        ],
+        "structural": [
+          "structural",
+          "struc",
+          "structure"
+        ],
+        "environmental": [
+          "environment",
+          "environmental",
+          "evs",
+          "evt"
+        ],
+        "defence": [
+          "defence",
+          "defense"
+        ],
+        "nanotechnology": [
+          "nano",
+          "nanotechnology",
+          "nt"
+        ],
+        "food_tech": [
+          "food tech",
+          "food technology"
+        ],
+        "nuclear": [
+          "nuclear"
+        ]
+      },
+      "programs": [
+        "M.Tech (AE)",
+        "M.Tech (AI)",
+        "M.Tech (Avionics)",
+        "M.Tech. (CS&E)",
+        "M.Tech. (Cyber Sec.)",
+        "M.Tech. (Data Sc)",
+        "M.Tech. (Defence Tech)",
+        "M.Tech. (EST)",
+        "M.Tech. (EVT)",
+        "M.Tech. (EVT) for WP",
+        "M.Tech. (Environ Engg)",
+        "M.Tech. (Food Tech)",
+        "M.Tech. (S T & In)",
+        "M.Tech. (VLSI)",
+        "M.Tech. (WT&M)",
+        "M.Tech.(Struc Engg)",
+        "M.Tech.(Struc Engg)-Wd"
+      ]
+    },
+    "mba": {
+      "display_name": "MBA (Master of Business Administration)",
+      "keywords": [
+        "mba",
+        "m.b.a",
+        "master of business administration",
+        "business administration",
+        "management",
+        "pgdm",
+        "business management"
+      ],
+      "specialization_keywords": {
+        "finance": [
+          "finance",
+          "fin",
+          "financial",
+          "fm"
+        ],
+        "marketing": [
+          "marketing",
+          "market",
+          "mm",
+          "sales"
+        ],
+        "hr": [
+          "hr",
+          "human resource",
+          "human resources"
+        ],
+        "international_business": [
+          "international business",
+          "ib",
+          "global business"
+        ],
+        "operations": [
+          "operations",
+          "supply chain",
+          "logistics",
+          "scm"
+        ],
+        "digital_marketing": [
+          "digital marketing",
+          "dm",
+          "digital"
+        ],
+        "analytics": [
+          "analytics",
+          "data analytics",
+          "business analytics",
+          "ba",
+          "bida"
+        ],
+        "entrepreneurship": [
+          "entrepreneurship",
+          "entrep",
+          "startup"
+        ],
+        "healthcare": [
+          "healthcare",
+          "health management",
+          "hm"
+        ],
+        "banking": [
+          "banking",
+          "bfsi",
+          "financial services"
+        ]
+      },
+      "programs": [
+        "MBA",
+        "MBA (A&FB)",
+        "MBA (BA)",
+        "MBA (BFS&I)",
+        "MBA (BIDA)",
+        "MBA (Digital Marketing)",
+        "MBA (Entrep)",
+        "MBA (FM)",
+        "MBA (Fin)",
+        "MBA (HM)",
+        "MBA (HR)",
+        "MBA (IB)",
+        "MBA (IBAI)",
+        "MBA (L&SCM)",
+        "MBA (M&S)",
+        "MBA (MM)",
+        "MBA - 3C",
+        "MBA(International)"
+      ]
+    },
+    "bba": {
+      "display_name": "BBA (Bachelor of Business Administration)",
+      "keywords": [
+        "bba",
+        "b.b.a",
+        "bachelor of business administration",
+        "business administration undergraduate",
+        "ug business"
+      ],
+      "specialization_keywords": {
+        "finance": [
+          "finance",
+          "financial"
+        ],
+        "marketing": [
+          "marketing",
+          "sales"
+        ],
+        "international_business": [
+          "international business",
+          "ib"
+        ],
+        "digital_marketing": [
+          "digital marketing",
+          "dm"
+        ],
+        "healthcare": [
+          "healthcare",
+          "hm"
+        ],
+        "banking": [
+          "banking",
+          "bfsi",
+          "financial services"
+        ],
+        "ai": [
+          "ai",
+          "artificial intelligence"
+        ],
+        "analytics": [
+          "analytics",
+          "data analytics",
+          "bi",
+          "business intelligence"
+        ],
+        "tourism": [
+          "tourism",
+          "travel",
+          "tm"
+        ]
+      },
+      "programs": [
+        "BBA",
+        "BBA (AI)",
+        "BBA (AI) (Hons./Hons. with Research)",
+        "BBA (BD)",
+        "BBA (BD) (Hons./Hons. with Research)",
+        "BBA (BFS&I) (Hons./Hons. with Research)",
+        "BBA (BFSI)",
+        "BBA (BI&DA)",
+        "BBA (BI&DA) (Hons./Hons. with Research)",
+        "BBA (DM)",
+        "BBA (DM) (Hons./Hons. with Research)",
+        "BBA (FBE)",
+        "BBA (FBE) (Hons./Hons. with Research)",
+        "BBA (FS&M)",
+        "BBA (FS&M) (Hons./Hons. with Research)",
+        "BBA (HM) (Hons./Hons. with Research)",
+        "BBA (Healthcare Mgmt)",
+        "BBA (Hons./Hons. with Research)",
+        "BBA (IB)",
+        "BBA (IB) (Hons./Hons. with Research)",
+        "BBA (IBAI)",
+        "BBA (IBAI) (Hons./Hons. with Research)",
+        "BBA (IBAI) - 3C",
+        "BBA (IBAI) - Intl",
+        "BBA (M&S)",
+        "BBA (M&S) (Hons./Hons. with Research)",
+        "BBA (TM)",
+        "BBA (TM) (Hons./Hons. with Research)",
+        "BBA - 3C",
+        "BBA LL.B. (H)",
+        "BBA(Intl)",
+        "BBE"
+      ]
+    },
+    "bca_mca": {
+      "display_name": "BCA/MCA (Computer Applications)",
+      "keywords": [
+        "bca",
+        "mca",
+        "b.c.a",
+        "m.c.a",
+        "bachelor of computer applications",
+        "master of computer applications",
+        "computer applications"
+      ],
+      "programs": [
+        "BCA",
+        "BCA (Hons./Hons. with Research)",
+        "BCA + MCA (Dual)",
+        "M.C.A."
+      ]
+    },
+    "bsc": {
+      "display_name": "B.Sc (Bachelor of Science)",
+      "keywords": [
+        "bsc",
+        "b.sc",
+        "b sc",
+        "bachelor of science",
+        "science undergraduate",
+        "ug science"
+      ],
+      "specialization_keywords": {
+        "physics": [
+          "physics",
+          "phy"
+        ],
+        "chemistry": [
+          "chemistry",
+          "chem"
+        ],
+        "mathematics": [
+          "mathematics",
+          "math",
+          "maths"
+        ],
+        "biology": [
+          "biology",
+          "bio",
+          "life science",
+          "life sciences"
+        ],
+        "biotechnology": [
+          "biotech",
+          "biotechnology",
+          "bt"
+        ],
+        "microbiology": [
+          "microbiology",
+          "micro",
+          "mb"
+        ],
+        "biochemistry": [
+          "biochemistry",
+          "biochem"
+        ],
+        "computer_science": [
+          "computer science",
+          "cs",
+          "it",
+          "information technology"
+        ],
+        "forensic": [
+          "forensic",
+          "forensics",
+          "fs"
+        ],
+        "psychology": [
+          "psychology",
+          "psy",
+          "clinical psychology"
+        ],
+        "zoology": [
+          "zoology",
+          "zoo"
+        ],
+        "botany": [
+          "botany",
+          "bot"
+        ],
+        "environmental": [
+          "environment",
+          "environmental",
+          "evs"
+        ],
+        "agriculture": [
+          "agriculture",
+          "agri",
+          "agro"
+        ],
+        "forestry": [
+          "forestry",
+          "forest"
+        ],
+        "nutrition": [
+          "nutrition",
+          "dietetics",
+          "food",
+          "n&d"
+        ],
+        "marine": [
+          "marine",
+          "marine science",
+          "ocean"
+        ],
+        "neuroscience": [
+          "neuroscience",
+          "neuro"
+        ],
+        "yoga": [
+          "yoga"
+        ],
+        "data_science": [
+          "data science",
+          "ai",
+          "artificial intelligence",
+          "ai&ds"
+        ],
+        "actuarial": [
+          "actuarial",
+          "actuarial science"
+        ],
+        "geology": [
+          "geology",
+          "geo"
+        ],
+        "anthropology": [
+          "anthropology",
+          "anthro"
+        ],
+        "nanotechnology": [
+          "nano",
+          "nanoscience"
+        ]
+      },
+      "programs": [
+        "B.Sc. (AI & DS) (Hons./Hons. with Research)",
+        "B.Sc. (AS)",
+        "B.Sc. (Actuarial Science) (Hons./Hons. with Research)",
+        "B.Sc. (Agri) (Hons./Hons. with Research)",
+        "B.Sc. (Anthropology) (Hons./Hons. with Research)",
+        "B.Sc. (BMS) (Hons./Hons. with Research)",
+        "B.Sc. (Biochemistry) (Hons./Hons. with Research)",
+        "B.Sc. (Biotechnology) (Hons./Hons. with Research)",
+        "B.Sc. (Botany) (Hons./Hons. with Research)",
+        "B.Sc. (CP) (Hons./Hons. with Research)",
+        "B.Sc. (Chemistry) (Hons./Hons. with Research)",
+        "B.Sc. (Environmental Science) (Hons./Hons. with Research)",
+        "B.Sc. (Forensic Sciences) (Hons./Hons. with Research)",
+        "B.Sc. (Forestry) (Hons./Hons. with Research)",
+        "B.Sc. (GI)",
+        "B.Sc. (Gen) (Hons./Hons. with Research)",
+        "B.Sc. (Geo-Informatics) (Hons./Hons. with Research)",
+        "B.Sc. (H) - Anthropology",
+        "B.Sc. (H) - MB",
+        "B.Sc. (H) - Mathematics",
+        "B.Sc. (H) - Neurosciences",
+        "B.Sc. (H) - Physics",
+        "B.Sc. (H) - Zoology",
+        "B.Sc. (H) BT - Intl",
+        "B.Sc. (H) Life Sc.",
+        "B.Sc. (IT)",
+        "B.Sc. (International)",
+        "B.Sc. (Life Science) (Hons./Hons. with Research)",
+        "B.Sc. (MLT) (Hons./Hons. with Research)",
+        "B.Sc. (Mathematics) (Hons./Hons. with Research)",
+        "B.Sc. (Med. Microbio. and Immu.) (Hons./Hons. with Research)",
+        "B.Sc. (Medical Biotechnology) (Hons./Hons. with Research)",
+        "B.Sc. (Microbiology) (Hons./Hons. with Research)",
+        "B.Sc. (N&D) (Hons./Hons. with Research)",
+        "B.Sc. (Neurosciences) (Hons./Hons. with Research)",
+        "B.Sc. (PFTT) (Hons./Hons. with Research)",
+        "B.Sc. (Physics) (Engg Phy / SC Phy) (Hons./Hons. with Research)",
+        "B.Sc. (Zoology) (Hons./Hons. with Research)",
+        "B.Sc. + M.Sc. - Biotech (Dual)",
+        "B.Sc. - (IT) (AI&DS / NS / P&SE / GD&D / MAD) (Hons./Hons. with Research)",
+        "B.Sc. Cli. Psy. (H)",
+        "B. Stat. (Hons./Hons. with Research)"
+      ]
+    },
+    "msc": {
+      "display_name": "M.Sc (Master of Science)",
+      "keywords": [
+        "msc",
+        "m.sc",
+        "m sc",
+        "master of science",
+        "science postgraduate",
+        "pg science"
+      ],
+      "specialization_keywords": {
+        "physics": [
+          "physics",
+          "phy"
+        ],
+        "chemistry": [
+          "chemistry",
+          "chem"
+        ],
+        "mathematics": [
+          "mathematics",
+          "math",
+          "maths"
+        ],
+        "biotechnology": [
+          "biotech",
+          "biotechnology",
+          "bt"
+        ],
+        "microbiology": [
+          "microbiology",
+          "micro",
+          "mb"
+        ],
+        "biochemistry": [
+          "biochemistry",
+          "biochem"
+        ],
+        "forensic": [
+          "forensic",
+          "forensics",
+          "fs"
+        ],
+        "environmental": [
+          "environment",
+          "environmental",
+          "evs"
+        ],
+        "agriculture": [
+          "agriculture",
+          "agri",
+          "agro"
+        ],
+        "forestry": [
+          "forestry",
+          "forest"
+        ],
+        "nutrition": [
+          "nutrition",
+          "food",
+          "f&n"
+        ],
+        "marine": [
+          "marine",
+          "marine science"
+        ],
+        "neuroscience": [
+          "neuroscience",
+          "neuro"
+        ],
+        "yoga": [
+          "yoga"
+        ],
+        "data_science": [
+          "data science",
+          "ai",
+          "ai & da"
+        ],
+        "wildlife": [
+          "wildlife"
+        ],
+        "immunology": [
+          "immunology",
+          "immuno"
+        ],
+        "virology": [
+          "virology",
+          "virus"
+        ],
+        "genomics": [
+          "genomics",
+          "genome"
+        ],
+        "hci": [
+          "hci",
+          "human computer interaction"
+        ],
+        "nanotechnology": [
+          "nano",
+          "nanoscience",
+          "nanomedicine"
+        ]
+      },
+      "programs": [
+        "M.Sc (AC)",
+        "M.Sc (AM)",
+        "M.Sc (AP)",
+        "M.Sc. ( GIS&RS)",
+        "M.Sc. (AG)",
+        "M.Sc. (AI & DA)",
+        "M.Sc. (AS)",
+        "M.Sc. (Ag.) - AE&C",
+        "M.Sc. (Agri) Agronomy",
+        "M.Sc. (Anthro)",
+        "M.Sc. (BI)",
+        "M.Sc. (BT - Intl)",
+        "M.Sc. (BT)",
+        "M.Sc. (BT) (1Yr)",
+        "M.Sc. (Biochem)",
+        "M.Sc. (CF & CS)",
+        "M.Sc. (Clinical Embryology)",
+        "M.Sc. (DS)",
+        "M.Sc. (EHSafety&M)",
+        "M.Sc. (EVS)",
+        "M.Sc. (F&N)",
+        "M.Sc. (FS)",
+        "M.Sc. (FS) (1Yr)",
+        "M.Sc. (FT)",
+        "M.Sc. (HCI)",
+        "M.Sc. (Horticulture (PHT)",
+        "M.Sc. (IT)",
+        "M.Sc. (Immunology)",
+        "M.Sc. (MB)",
+        "M.Sc. (MB) (1Yr)",
+        "M.Sc. (MCB)",
+        "M.Sc. (MMB)",
+        "M.Sc. (MSM)",
+        "M.Sc. (Med Phy)",
+        "M.Sc. (Molecular Chemistry)",
+        "M.Sc. (Nanomedicine)",
+        "M.Sc. (Nanosc by Research)",
+        "M.Sc. (Neurosc)",
+        "M.Sc. (Neurosc) (1Yr)",
+        "M.Sc. (Operations Res.)",
+        "M.Sc. (PMB)",
+        "M.Sc. (SC&RB)",
+        "M.Sc. (Virology)",
+        "M.Sc. (Yoga)",
+        "M.Sc. Chemistry (Org./Inorg./Phy.)",
+        "M.Sc. Physics (Astrophy./QM/P&QO/MS/NP)",
+        "M.Sc. Physics (RT)",
+        "M.Sc. QT (QC/Ss/M&D)",
+        "M.Sc.(Wildlife Sc)",
+        "M.Stat."
+      ]
+    },
+    "ba": {
+      "display_name": "B.A. (Bachelor of Arts)",
+      "keywords": [
+        "ba",
+        "b.a",
+        "b a",
+        "bachelor of arts",
+        "arts undergraduate",
+        "ug arts",
+        "humanities"
+      ],
+      "specialization_keywords": {
+        "psychology": [
+          "psychology",
+          "psy",
+          "applied psychology",
+          "app psy"
+        ],
+        "economics": [
+          "economics",
+          "eco",
+          "business economics"
+        ],
+        "english": [
+          "english",
+          "eng"
+        ],
+        "history": [
+          "history",
+          "his"
+        ],
+        "political_science": [
+          "political science",
+          "pol sc",
+          "politics"
+        ],
+        "sociology": [
+          "sociology",
+          "socio"
+        ],
+        "geography": [
+          "geography",
+          "geo"
+        ],
+        "journalism": [
+          "journalism",
+          "mass communication",
+          "j&mc",
+          "jmc",
+          "media"
+        ],
+        "international_relations": [
+          "international relations",
+          "ir",
+          "intl rlts"
+        ],
+        "philosophy": [
+          "philosophy",
+          "phil"
+        ],
+        "languages": [
+          "french",
+          "german",
+          "spanish",
+          "sanskrit"
+        ],
+        "public_admin": [
+          "public administration",
+          "pa"
+        ],
+        "defence": [
+          "defence",
+          "defense",
+          "strategic studies",
+          "d&ss"
+        ],
+        "acting": [
+          "acting",
+          "drama",
+          "theatre"
+        ],
+        "fashion": [
+          "fashion",
+          "ft&ws",
+          "textile"
+        ]
+      },
+      "programs": [
+        "B.A. (Acting)",
+        "B.A. (Acting) (Hons./Hons. with Research)",
+        "B.A. (Applied Psychology) (Hons./Hons. with Research)",
+        "B.A. (Business Economics) (Hons./Hons. with Research)",
+        "B.A. (Defence & Strategic Studies) (Hons./Hons. with Research)",
+        "B.A. (Economics) (Hons./Hons. with Research)",
+        "B.A. (English) (Hons./Hons. with Research)",
+        "B.A. (FT&WS)",
+        "B.A. (FT&WS) (Hons./Hons. with Research)",
+        "B.A. (French) (Hons./Hons. with Research)",
+        "B.A. (GDD)",
+        "B.A. (GDD) (Hons./Hons. with Research)",
+        "B.A. (General) (Hons./Hons. with Research)",
+        "B.A. (Geography) (Hons./Hons. with Research)",
+        "B.A. (German) (Hons./Hons. with Research)",
+        "B.A. (H) - English",
+        "B.A. (H) - French",
+        "B.A. (H) - German",
+        "B.A. (H) - Political Science",
+        "B.A. (H) - Public Administration",
+        "B.A. (H) - Sanskrit",
+        "B.A. (H) - Sociology",
+        "B.A. (H) - Spanish",
+        "B.A. (H) App. Psy.",
+        "B.A. (H) App. Psy. - 3C",
+        "B.A. (H) App. Psy. - Intl",
+        "B.A. (H) Geography",
+        "B.A. (H) Intl. Rlts. - 3C",
+        "B.A. (History) (Hons./Hons. with Research)",
+        "B.A. (International Relation) (Hons./Hons. with Research)",
+        "B.A. (J & MC) (Hons./Hons. with Research)",
+        "B.A. (Phil., Pol. & Eco.) (Hons./Hons. with Research)",
+        "B.A. (Philosophy) (Hons./Hons. with Research)",
+        "B.A. (Political Science) (Hons./Hons. with Research)",
+        "B.A. (Public Administration) (Hons./Hons. with Research)",
+        "B.A. (Sociology) (Hons./Hons. with Research)",
+        "B.A. (Spanish) (Hons./Hons. with Research)",
+        "B.A. (VEA&C)",
+        "B.A. (VEA&C) (Hons./Hons. with Research)",
+        "B.A. LL.B",
+        "B.A.(H) - Eco",
+        "B.A.(H) - PPE",
+        "B.A.(H) His.",
+        "B.A.(H)-Intl. Rlts",
+        "B.A.,LL.B (H)",
+        "BA (J&MC)",
+        "BA (J&MC) - 3C"
+      ]
+    },
+    "ma": {
+      "display_name": "M.A. (Master of Arts)",
+      "keywords": [
+        "ma",
+        "m.a",
+        "m a",
+        "master of arts",
+        "arts postgraduate",
+        "pg arts"
+      ],
+      "specialization_keywords": {
+        "psychology": [
+          "psychology",
+          "psy",
+          "clinical psychology",
+          "cli psy",
+          "counselling",
+          "coun psy",
+          "app psy"
+        ],
+        "economics": [
+          "economics",
+          "eco"
+        ],
+        "english": [
+          "english",
+          "eng",
+          "linguistics"
+        ],
+        "history": [
+          "history",
+          "his"
+        ],
+        "political_science": [
+          "political science",
+          "pol sc"
+        ],
+        "sociology": [
+          "sociology",
+          "socio"
+        ],
+        "geography": [
+          "geography",
+          "geo"
+        ],
+        "journalism": [
+          "journalism",
+          "mass communication",
+          "j&mc",
+          "jmc",
+          "media",
+          "pr"
+        ],
+        "international_relations": [
+          "international relations",
+          "ir"
+        ],
+        "defence": [
+          "defence",
+          "defense",
+          "strategic studies",
+          "d&ss"
+        ],
+        "public_admin": [
+          "public administration",
+          "pa"
+        ],
+        "gender": [
+          "gender studies",
+          "gender"
+        ],
+        "development": [
+          "development studies",
+          "dvpt"
+        ]
+      },
+      "programs": [
+        "M. A. (A&MM)",
+        "M. A. (PR&EM)",
+        "M.A. (App Psy)",
+        "M.A. (App Psy) (1Yr)",
+        "M.A. (Applied Linguistics)",
+        "M.A. (Cli Psy)",
+        "M.A. (Cli Psy) (1Yr)",
+        "M.A. (Cli Psy) - RCI Regulated",
+        "M.A. (Coun Psy)",
+        "M.A. (Coun Psy) (1Yr)",
+        "M.A. (D&SS)",
+        "M.A. (Dvpt St.)",
+        "M.A. (English)",
+        "M.A. (English) (1Yr)",
+        "M.A. (FT&WS)",
+        "M.A. (GDD)",
+        "M.A. (Gender Studies)",
+        "M.A. (Geography)",
+        "M.A. (History)",
+        "M.A. (IR)",
+        "M.A. (IR) (1Yr)",
+        "M.A. (IR) - 3C",
+        "M.A. (OP)",
+        "M.A. (OP) (1Yr)",
+        "M.A. (PA)",
+        "M.A. (Pol Sc)",
+        "M.A. (Sanskrit)",
+        "M.A. (Sociology)",
+        "M.A. (VEA&C)",
+        "M.A.(PPG)",
+        "MA (J&MC)",
+        "MA (J&MC) (1Yr)"
+      ]
+    },
+    "commerce": {
+      "display_name": "B.Com / M.Com (Commerce)",
+      "keywords": [
+        "bcom",
+        "b.com",
+        "b com",
+        "mcom",
+        "m.com",
+        "m com",
+        "bachelor of commerce",
+        "master of commerce",
+        "commerce"
+      ],
+      "specialization_keywords": {
+        "finance": [
+          "finance",
+          "fin",
+          "financial"
+        ],
+        "accounting": [
+          "accounting",
+          "accounts",
+          "acca",
+          "a&f"
+        ],
+        "marketing": [
+          "marketing",
+          "mktg"
+        ],
+        "hr": [
+          "hr",
+          "human resource"
+        ]
+      },
+      "programs": [
+        "B.Com. (H)",
+        "B.Com. (H) - A&F Intg (ACCA)",
+        "B.Com. (H) - FA",
+        "B.Com. (Hons./Hons. with Research)",
+        "B.Com. LL.B. (H)",
+        "B.Com.-3C",
+        "M.Com",
+        "M.Com. (Fin./Mktg/HR)"
+      ]
+    },
+    "law": {
+      "display_name": "Law Programs (LLB / LLM)",
+      "keywords": [
+        "llb",
+        "ll.b",
+        "llm",
+        "ll.m",
+        "law",
+        "legal",
+        "advocate",
+        "lawyer",
+        "bachelor of law",
+        "master of law",
+        "ba llb",
+        "bba llb",
+        "bcom llb"
+      ],
+      "specialization_keywords": {
+        "corporate": [
+          "corporate",
+          "business law",
+          "bl",
+          "cb&il"
+        ],
+        "criminal": [
+          "criminal",
+          "crim"
+        ],
+        "constitutional": [
+          "constitutional",
+          "cl"
+        ],
+        "intellectual_property": [
+          "intellectual property",
+          "ip",
+          "patent"
+        ],
+        "international": [
+          "international",
+          "itel"
+        ],
+        "human_rights": [
+          "human rights",
+          "hrts"
+        ],
+        "family": [
+          "family",
+          "fl"
+        ],
+        "taxation": [
+          "taxation",
+          "tax",
+          "tl"
+        ]
+      },
+      "programs": [
+        "B.A. LL.B",
+        "B.A.,LL.B (H)",
+        "B.Com. LL.B. (H)",
+        "BBA LL.B. (H)",
+        "LL.B (H)",
+        "LLM (BL)",
+        "LLM (CB&IL)",
+        "LLM (CL&CS)",
+        "LLM (CL)",
+        "LLM (Crim. L)",
+        "LLM (FL)",
+        "LLM (HRts)",
+        "LLM (IP)",
+        "LLM (ITEL)",
+        "LLM (TL)"
+      ]
+    },
+    "design": {
+      "display_name": "Design Programs (B.Des / M.Des)",
+      "keywords": [
+        "bdes",
+        "b.des",
+        "b des",
+        "mdes",
+        "m.des",
+        "m des",
+        "design",
+        "bachelor of design",
+        "master of design",
+        "b.design"
+      ],
+      "specialization_keywords": {
+        "fashion": [
+          "fashion",
+          "fd",
+          "fc",
+          "fashion design"
+        ],
+        "interior": [
+          "interior",
+          "id",
+          "interior design"
+        ],
+        "product": [
+          "product",
+          "pd",
+          "product design"
+        ],
+        "textile": [
+          "textile",
+          "td"
+        ],
+        "ux": [
+          "ux",
+          "user experience",
+          "ui",
+          "ux design"
+        ]
+      },
+      "programs": [
+        "B. Des. (FC)",
+        "B. Des. (FD)",
+        "B. Des. (FD) - 3C",
+        "B. Des. (FT)",
+        "B. Des. (PD)",
+        "B. Des. (TD)",
+        "B.Design (UX Design)",
+        "B.I.D.",
+        "M. Des. (FT)",
+        "M.I.D."
+      ]
+    },
+    "pharmacy": {
+      "display_name": "Pharmacy Programs (B.Pharm / M.Pharm)",
+      "keywords": [
+        "bpharm",
+        "b.pharm",
+        "b pharm",
+        "mpharm",
+        "m.pharm",
+        "m pharm",
+        "pharmacy",
+        "pharmaceutical",
+        "pharmacist",
+        "pharma"
+      ],
+      "specialization_keywords": {
+        "pharmaceutics": [
+          "pharmaceutics"
+        ],
+        "pharmacology": [
+          "pharmacology"
+        ],
+        "analysis": [
+          "analysis",
+          "pa",
+          "pharmaceutical analysis"
+        ],
+        "chemistry": [
+          "chemistry",
+          "pc",
+          "pharmaceutical chemistry"
+        ],
+        "regulatory": [
+          "regulatory",
+          "dra",
+          "pra"
+        ]
+      },
+      "programs": [
+        "B.Pharm",
+        "M. Pharm (PP&PM)",
+        "M.Pharm (DRA)",
+        "M.Pharm (IP)",
+        "M.Pharm (PA)",
+        "M.Pharm (PC)",
+        "M.Pharm (PRA)",
+        "M.Pharm (Pharmaceutics)",
+        "M.Pharm (Pharmacology)"
+      ]
+    },
+    "education": {
+      "display_name": "Education Programs (B.Ed / M.Ed)",
+      "keywords": [
+        "bed",
+        "b.ed",
+        "b ed",
+        "med",
+        "m.ed",
+        "m ed",
+        "education",
+        "bachelor of education",
+        "master of education",
+        "teacher",
+        "teaching",
+        "d.el.ed",
+        "b.el.ed",
+        "elementary education",
+        "special education"
+      ],
+      "specialization_keywords": {
+        "special_education": [
+          "special education",
+          "spl edu",
+          "asd",
+          "ld",
+          "id",
+          "autism",
+          "learning disability"
+        ],
+        "elementary": [
+          "elementary",
+          "el.ed"
+        ],
+        "physical": [
+          "physical education",
+          "p.ed",
+          "pe",
+          "sports"
+        ]
+      },
+      "programs": [
+        "B.Ed.",
+        "B.Ed. - Special Education (ASD)",
+        "B.Ed. - Special Education (LD)",
+        "B.Ed. Special Education (ID)",
+        "D.El.Ed.",
+        "M.Ed.",
+        "M.Ed. - Special Education (LD)",
+        "M.Ed. - Spl.Edu. (ASD)",
+        "M.Ed. Special Education (ID)",
+        "M.P. Ed.",
+        "Integrated B.A. B.Ed. Special Education",
+        "Integrated B.Com. B.Ed. Special Education",
+        "Integrated B.Sc. B.Ed. Special Education",
+        "Intg B.A. B.Ed. Spl. Ed. (Intellectual Disability - Middle Stage)",
+        "Intgd B.Ed. M. Ed. - Spl Edu (ID)",
+        "Intgd B.Ed. M. Ed. - Spl Edu (SLD)"
+      ]
+    },
+    "fine_arts": {
+      "display_name": "Fine Arts / Performing Arts (BFA / MFA / BPA)",
+      "keywords": [
+        "bfa",
+        "mfa",
+        "bpa",
+        "fine arts",
+        "performing arts",
+        "visual arts",
+        "art",
+        "painting",
+        "animation",
+        "music",
+        "dance"
+      ],
+      "specialization_keywords": {
+        "animation": [
+          "animation",
+          "animate"
+        ],
+        "visual_communication": [
+          "visual communication",
+          "vc"
+        ],
+        "painting": [
+          "painting",
+          "p"
+        ],
+        "music": [
+          "music",
+          "tabla",
+          "vocal",
+          "hindustani",
+          "sitar",
+          "violin"
+        ],
+        "applied_arts": [
+          "applied arts",
+          "aa"
+        ]
+      },
+      "programs": [
+        "BFA",
+        "BFA (Animation)",
+        "BFA (VC)",
+        "BPA - (Tabla)",
+        "BPA - Hindustani Music (Vocal)",
+        "BPA - Instrumental Music (Sitar/Violin)",
+        "MFA (AA)",
+        "MFA (P)",
+        "MFA (VC)"
+      ]
+    },
+    "medical_health": {
+      "display_name": "Medical & Health Sciences",
+      "keywords": [
+        "bpt",
+        "mpt",
+        "bot",
+        "mot",
+        "physiotherapy",
+        "occupational therapy",
+        "health",
+        "medical",
+        "nursing",
+        "hospital management",
+        "public health",
+        "mph",
+        "mha",
+        "healthcare"
+      ],
+      "specialization_keywords": {
+        "physiotherapy": [
+          "physiotherapy",
+          "physio",
+          "pt",
+          "bpt",
+          "mpt"
+        ],
+        "occupational_therapy": [
+          "occupational therapy",
+          "ot",
+          "bot",
+          "mot"
+        ],
+        "ortho": [
+          "ortho",
+          "orthopedic",
+          "orthopedics"
+        ],
+        "neuro": [
+          "neuro",
+          "neurological",
+          "neurology"
+        ],
+        "pediatric": [
+          "pediatric",
+          "pedi",
+          "paediatric"
+        ],
+        "sports": [
+          "sports",
+          "sports medicine",
+          "sm"
+        ],
+        "hospital_admin": [
+          "hospital administration",
+          "hospital management",
+          "mha"
+        ],
+        "public_health": [
+          "public health",
+          "mph"
+        ]
+      },
+      "programs": [
+        "BOT",
+        "BPT",
+        "MPT (Ortho/Neuro/Pedi./SM/CP)",
+        "MoT (Neuro/Geri./Pedi.)",
+        "MHA",
+        "MPH",
+        "BBA (Healthcare Mgmt)",
+        "BBA (HM) (Hons./Hons. with Research)"
+      ]
+    },
+    "architecture": {
+      "display_name": "Architecture & Planning",
+      "keywords": [
+        "barch",
+        "b.arch",
+        "march",
+        "m.arch",
+        "architecture",
+        "architect",
+        "bplan",
+        "b.plan",
+        "mplan",
+        "m.plan",
+        "planning",
+        "urban planning",
+        "town planning"
+      ],
+      "programs": [
+        "B.Arch.",
+        "B.Plan",
+        "M.Arch.",
+        "M.Plan (Urban Planning)",
+        "MUD"
+      ]
+    },
+    "hotel_tourism": {
+      "display_name": "Hotel Management & Tourism",
+      "keywords": [
+        "hotel management",
+        "hospitality",
+        "hotel",
+        "tourism",
+        "travel",
+        "bhm",
+        "mttm",
+        "catering"
+      ],
+      "programs": [
+        "Bachelor of Hotel Management",
+        "MTTM",
+        "BBA (TM)",
+        "BBA (TM) (Hons./Hons. with Research)"
+      ]
+    },
+    "social_work": {
+      "display_name": "Social Work",
+      "keywords": [
+        "bsw",
+        "msw",
+        "social work",
+        "social service"
+      ],
+      "programs": [
+        "BSW",
+        "BSW (Hons./Hons. with Research)",
+        "MSW"
+      ]
+    },
+    "integrated": {
+      "display_name": "Integrated / Dual Degree Programs",
+      "keywords": [
+        "integrated",
+        "intg",
+        "dual",
+        "dual degree",
+        "5 year",
+        "five year",
+        "combined",
+        "intgd"
+      ],
+      "programs": [
+        "Intg B.Tech - M.Tech (AE)",
+        "Intg B.Tech - M.Tech (BT)",
+        "Intg B.Tech - M.Tech (Defence Tech)",
+        "Intg M.Sc (BT)- Ph.D. (BT)",
+        "B.Sc. + M.Sc. - Biotech (Dual)",
+        "BCA + MCA (Dual)"
+      ]
+    },
+    "certificate_diploma": {
+      "display_name": "Certificate / Diploma / PGD Programs",
+      "keywords": [
+        "pgd",
+        "pgdm",
+        "diploma",
+        "certificate",
+        "certification",
+        "short course",
+        "professional diploma",
+        "psy.d",
+        "psyd"
+      ],
+      "programs": [
+        "ADCGC",
+        "Amity-Merck Cer. Prg. (AT&I in BS)",
+        "C.C.C.G",
+        "Certificate (PC&VC)",
+        "Certificate (Photography)",
+        "Certificate Course (ELP&SH)",
+        "DCR",
+        "DHO",
+        "M. Phil (ClI Psy)",
+        "PGD (CM)",
+        "PGD (LBM)",
+        "PGD (MFT)",
+        "PGD - Actg",
+        "PGD - CV&I",
+        "PGD(PP)",
+        "PGDCP",
+        "PGDPO",
+        "PGDYT",
+        "Prof. Cer. Cou. (DA)",
+        "Prof. Dip. (CP)",
+        "Psy. D. (Cl. Psy.)",
+        "Psy. D. (Cl. Psy.) - L"
+      ]
+    },
+    "phd": {
+      "display_name": "Ph.D (Doctoral Programs)",
+      "keywords": [
+        "phd",
+        "ph.d",
+        "ph d",
+        "doctoral",
+        "doctorate",
+        "research",
+        "doctor of philosophy",
+        "research degree",
+        "research program",
+        "doctoral program",
+        "phd program",
+        "phd course",
+        "after masters",
+        "after pg"
+      ],
+      "specialization_keywords": {
+        "engineering": [
+          "engineering",
+          "cse",
+          "ece",
+          "civil",
+          "electrical",
+          "mechanical",
+          "mae",
+          "automobile"
+        ],
+        "computer_science": [
+          "computer science",
+          "cse",
+          "cs",
+          "ai",
+          "artificial intelligence",
+          "it",
+          "information technology"
+        ],
+        "biotechnology": [
+          "biotech",
+          "biotechnology",
+          "bt",
+          "genomics",
+          "stem cell"
+        ],
+        "management": [
+          "management",
+          "finance",
+          "commerce",
+          "logistics",
+          "supply chain"
+        ],
+        "science": [
+          "physics",
+          "chemistry",
+          "mathematics",
+          "statistics"
+        ],
+        "life_sciences": [
+          "biology",
+          "microbiology",
+          "immunology",
+          "virology",
+          "molecular",
+          "neuroscience"
+        ],
+        "psychology": [
+          "psychology",
+          "cli psy",
+          "clinical psychology"
+        ],
+        "education": [
+          "education",
+          "spl edu",
+          "special education"
+        ],
+        "law": [
+          "law",
+          "legal"
+        ],
+        "arts": [
+          "english",
+          "history",
+          "political science",
+          "sociology",
+          "economics",
+          "geography"
+        ],
+        "pharmacy": [
+          "pharmaceutical",
+          "pharmacy"
+        ],
+        "health": [
+          "physiotherapy",
+          "occupational therapy",
+          "public health"
+        ],
+        "agriculture": [
+          "agriculture",
+          "forestry",
+          "horticulture"
+        ],
+        "design": [
+          "design",
+          "fashion",
+          "fine arts"
+        ],
+        "environmental": [
+          "environmental",
+          "renewable energy",
+          "solar energy"
+        ]
+      },
+      "programs": [
+        "Ph. D in Architecture & Planning",
+        "Ph. D in Architecture & Planning (Part Time)",
+        "Ph. D. (AE)",
+        "Ph. D. (AE) - PT",
+        "Ph. D. (Bioinformatics)",
+        "Ph. D. (Bioinformatics) - PT",
+        "Ph. D. in Microbial Technology",
+        "Ph.D (Intl. Rlts)",
+        "Ph.D (Intl. Rlts) - PT",
+        "Ph.D (Sociology)",
+        "Ph.D (Sociology) - Part Time",
+        "Ph.D - Foods and Nutrition",
+        "Ph.D - Foods and Nutrition - Part Time",
+        "Ph.D in AI",
+        "Ph.D in AI (Part Time)",
+        "Ph.D in Agriculture",
+        "Ph.D in Agriculture (Part Time)",
+        "Ph.D in Anthropology",
+        "Ph.D in Anthropology (Part Time)",
+        "Ph.D in Biosensors - FT",
+        "Ph.D in Biosensors - PT",
+        "Ph.D in Chemistry",
+        "Ph.D in Chemistry (Part Time)",
+        "Ph.D in Commerce",
+        "Ph.D in Commerce (Part Time)",
+        "Ph.D in DF&NM",
+        "Ph.D in DF&NM - PT",
+        "Ph.D in EHS",
+        "Ph.D in EHS (Part Time)",
+        "Ph.D in Education",
+        "Ph.D in Education (Part Time)",
+        "Ph.D in English",
+        "Ph.D in English (Part Time)",
+        "Ph.D in Environmental Sciences",
+        "Ph.D in Environmental Sciences (Part Time)",
+        "Ph.D in Finance",
+        "Ph.D in Finance (Part Time)",
+        "Ph.D in Food Technology",
+        "Ph.D in Food Technology (Part Time)",
+        "Ph.D in Geo-Informatics and Remote Sensing",
+        "Ph.D in Geo-Informatics and Remote Sensing (Part Time)",
+        "Ph.D in Hospitality",
+        "Ph.D in Hospitality (Part Time)",
+        "Ph.D in Immunology",
+        "Ph.D in Immunology (Part Time)",
+        "Ph.D in Information Technology",
+        "Ph.D in Information Technology - Part Time",
+        "Ph.D in Linguistics and Cognitive Science",
+        "Ph.D in Linguistics and Cognitive Science (Part Time)",
+        "Ph.D in Management",
+        "Ph.D in Management (Part Time)",
+        "Ph.D in Materials and Devices - FT",
+        "Ph.D in Materials and Devices - PT",
+        "Ph.D in Mathematics",
+        "Ph.D in Mathematics (Part Time)",
+        "Ph.D in Microbial Technology (Part Time)",
+        "Ph.D in Nanoscience and Nanotechnology",
+        "Ph.D in Nanoscience and Nanotechnology (Part Time)",
+        "Ph.D in Natural Product Chemistry",
+        "Ph.D in Natural Product Chemistry (Part Time)",
+        "Ph.D in Pharmaceutical Sciences",
+        "Ph.D in Pharmaceutical Sciences (Part Time)",
+        "Ph.D in Physical Education",
+        "Ph.D in Physical Education (Part Time)",
+        "Ph.D in Physics",
+        "Ph.D in Physics (Part Time)",
+        "Ph.D in Physiotherapy",
+        "Ph.D in Physiotherapy (Part Time)",
+        "Ph.D in Psychology (Part Time)",
+        "Ph.D in Renewable and Alternate Energy - FT",
+        "Ph.D in Renewable and Alternate Energy - PT",
+        "Ph.D in Social Work",
+        "Ph.D in Social Work (Part Time)",
+        "Ph.D in Solar Energy - FT",
+        "Ph.D in Solar Energy - PT",
+        "Ph.D in Tran. Immunology",
+        "Ph.D in Tran. Immunology (Part Time)",
+        "Ph.D in Travel and Tourism",
+        "Ph.D in Travel and Tourism (Part Time)",
+        "Ph.D in Virology",
+        "Ph.D in Virology (Part Time)",
+        "Ph.D. (Automobile Engineering)",
+        "Ph.D. (Automobile Engineering) - PT",
+        "Ph.D. (C&MO) - PT",
+        "Ph.D. (Cli Psy)",
+        "Ph.D. (Cli Psy) - PT",
+        "Ph.D. (D&SS)",
+        "Ph.D. (D&SS) - PT",
+        "Ph.D. (Defence Tech)",
+        "Ph.D. (Defence Tech) - PT",
+        "Ph.D. (Fashion)",
+        "Ph.D. (Fashion) - PT",
+        "Ph.D. (Fine Arts)",
+        "Ph.D. (Fine Arts) - PT",
+        "Ph.D. (Forestry)",
+        "Ph.D. (Forestry) - PT",
+        "Ph.D. (GPP&L)",
+        "Ph.D. (GPP&L) - PT",
+        "Ph.D. (Genomics)",
+        "Ph.D. (Genomics) - PT",
+        "Ph.D. (Geography) - PT",
+        "Ph.D. (History)",
+        "Ph.D. (History) - PT",
+        "Ph.D. (Hospital Administration)",
+        "Ph.D. (Hospital Administration) - PT",
+        "Ph.D. (ISM)",
+        "Ph.D. (ISM) - PT",
+        "Ph.D. (Logistics and Supply Chain Management)",
+        "Ph.D. (Logistics and Supply Chain Management) - PT",
+        "Ph.D. (Marine Science)",
+        "Ph.D. (Marine Science) - PT",
+        "Ph.D. (Medi. Phy)",
+        "Ph.D. (Medi. Phy) - PT",
+        "Ph.D. (Medical Microbiology)",
+        "Ph.D. (Medical Microbiology) - PT",
+        "Ph.D. (Molecular Medicine)",
+        "Ph.D. (Molecular Medicine) - PT",
+        "Ph.D. (Molecular Sci & Eng)",
+        "Ph.D. (Molecular Sci & Eng) - PT",
+        "Ph.D. (Nanomedicine)",
+        "Ph.D. (Nanomedicine) - PT",
+        "Ph.D. (Occupational Therapy)",
+        "Ph.D. (Occupational Therapy) - PT",
+        "Ph.D. (PP&G)",
+        "Ph.D. (PP&G) - PT",
+        "Ph.D. (Physiology)",
+        "Ph.D. (Physiology) - PT",
+        "Ph.D. (Public Health)",
+        "Ph.D. (Public Health)- PT",
+        "Ph.D. (SS&T)",
+        "Ph.D. (SS&T) - PT",
+        "Ph.D. (Sanskrit)",
+        "Ph.D. (Sanskrit) - PT",
+        "Ph.D. (Stem Cell Sci & Tech)",
+        "Ph.D. (Stem Cell Sci & Tech) - PT",
+        "Ph.D. (Synthetic Bio. and Genome Engg.)",
+        "Ph.D. (Synthetic Bio. and Genome Engg.) - PT",
+        "Ph.D. (Yoga)",
+        "Ph.D. (Yoga) - PT",
+        "Ph.D. in Artificial Intelligence (After 4YrsUG)",
+        "Ph.D. in BT (After 4YrsUG)",
+        "Ph.D. in Biotechnology",
+        "Ph.D. in Biotechnology (Part Time)",
+        "Ph.D. in CC & ES",
+        "Ph.D. in CC & ES (Part Time)",
+        "Ph.D. in CSE",
+        "Ph.D. in CSE (After 4YrsUG)",
+        "Ph.D. in CSE (Part Time)",
+        "Ph.D. in Chem (After 4YrsUG)",
+        "Ph.D. in Civil Engg.",
+        "Ph.D. in Civil Engg. (Part Time)",
+        "Ph.D. in Design",
+        "Ph.D. in Design (Part Time)",
+        "Ph.D. in ECE",
+        "Ph.D. in ECE (Part Time)",
+        "Ph.D. in Economics",
+        "Ph.D. in Economics (Part Time)",
+        "Ph.D. in Electrical Engg.",
+        "Ph.D. in Electrical Engg. (Part Time)",
+        "Ph.D. in Food Technology (After 4YrsUG)",
+        "Ph.D. in Forensic Sciences (After 4YrsUG)",
+        "Ph.D. in Forensic Sciences (Part Time)",
+        "Ph.D. in Geography",
+        "Ph.D. in Horticulture",
+        "Ph.D. in Horticulture (Part Time)",
+        "Ph.D. in Law",
+        "Ph.D. in Law (Part Time)",
+        "Ph.D. in MAE",
+        "Ph.D. in MAE (Part Time)",
+        "Ph.D. in Mass Communication",
+        "Ph.D. in Mass Communication-Part Time",
+        "Ph.D. in Natural Resources & Sustainable Development",
+        "Ph.D. in Natural Resources & Sustainable Development (Part Time)",
+        "Ph.D. in Neurosciences",
+        "Ph.D. in Neurosciences (Part Time)",
+        "Ph.D. in Nuclear Science and Technology",
+        "Ph.D. in Nuclear Science and Technology (Part Time)",
+        "Ph.D. in Political Science",
+        "Ph.D. in Political Science (Part Time)",
+        "Ph.D. in Psychology",
+        "Ph.D. in Spl. Edu.",
+        "Ph.D. in Spl. Edu. (Part Time)",
+        "Ph.D. in Statistics",
+        "Ph.D. in Statistics (Part Time)",
+        "Ph.D. in Wildlife Sciences",
+        "Ph.D. in Wildlife Sciences (Part Time)",
+        "Ph.D.(FS)"
+      ]
+    },
+    "other": {
+      "display_name": "Other Programs",
+      "keywords": [
+        "bpes",
+        "mbe",
+        "bbe"
+      ],
+      "programs": [
+        "BPES",
+        "MBE",
+        "BBE"
+      ]
+    }
+  },
+  "program_names": [
+    "ADCGC",
+    "Amity-Merck Cer. Prg. (AT&I in BS)",
+    "B. Des. (FC)",
+    "B. Des. (FD)",
+    "B. Des. (FD) - 3C",
+    "B. Des. (FT)",
+    "B. Des. (PD)",
+    "B. Des. (TD)",
+    "B. Stat. (Hons./Hons. with Research)",
+    "B.A. (Acting)",
+    "B.A. (Acting) (Hons./Hons. with Research)",
+    "B.A. (Applied Psychology) (Hons./Hons. with Research)",
+    "B.A. (Business Economics) (Hons./Hons. with Research)",
+    "B.A. (Defence & Strategic Studies) (Hons./Hons. with Research)",
+    "B.A. (Economics) (Hons./Hons. with Research)",
+    "B.A. (English) (Hons./Hons. with Research)",
+    "B.A. (FT&WS)",
+    "B.A. (FT&WS) (Hons./Hons. with Research)",
+    "B.A. (French) (Hons./Hons. with Research)",
+    "B.A. (GDD)",
+    "B.A. (GDD) (Hons./Hons. with Research)",
+    "B.A. (General) (Hons./Hons. with Research)",
+    "B.A. (Geography) (Hons./Hons. with Research)",
+    "B.A. (German) (Hons./Hons. with Research)",
+    "B.A. (H) - English",
+    "B.A. (H) - French",
+    "B.A. (H) - German",
+    "B.A. (H) - Political Science",
+    "B.A. (H) - Public Administration",
+    "B.A. (H) - Sanskrit",
+    "B.A. (H) - Sociology",
+    "B.A. (H) - Spanish",
+    "B.A. (H) App. Psy.",
+    "B.A. (H) App. Psy. - 3C",
+    "B.A. (H) App. Psy. - Intl",
+    "B.A. (H) Geography",
+    "B.A. (H) Intl. Rlts. - 3C",
+    "B.A. (History) (Hons./Hons. with Research)",
+    "B.A. (International Relation) (Hons./Hons. with Research)",
+    "B.A. (J & MC) (Hons./Hons. with Research)",
+    "B.A. (Phil., Pol. & Eco.) (Hons./Hons. with Research)",
+    "B.A. (Philosophy) (Hons./Hons. with Research)",
+    "B.A. (Political Science) (Hons./Hons. with Research)",
+    "B.A. (Public Administration) (Hons./Hons. with Research)",
+    "B.A. (Sanskrit) (Hons./Hons. with Research)",
+    "B.A. (Sociology) (Hons./Hons. with Research)",
+    "B.A. (Spanish) (Hons./Hons. with Research)",
+    "B.A. (VEA&C)",
+    "B.A. (VEA&C) (Hons./Hons. with Research)",
+    "B.A. LL.B",
+    "B.A.(H) - Eco",
+    "B.A.(H) - PPE",
+    "B.A.(H) His.",
+    "B.A.(H)-Intl. Rlts",
+    "B.A.,LL.B (H)",
+    "B.Arch.",
+    "B.Com. (H)",
+    "B.Com. (H) - A&F Intg (ACCA)",
+    "B.Com. (H) - FA",
+    "B.Com. (Hons./Hons. with Research)",
+    "B.Com. LL.B. (H)",
+    "B.Com.-3C",
+    "B.Design (UX Design)",
+    "B.Ed.",
+    "B.Ed. - Special Education (ASD)",
+    "B.Ed. - Special Education (LD)",
+    "B.Ed. Special Education (ID)",
+    "B.El.Ed.",
+    "B.I.D.",
+    "B.P. Ed.",
+    "B.Pharm",
+    "B.Plan",
+    "B.Sc. (AI & DS) (Hons./Hons. with Research)",
+    "B.Sc. (AS)",
+    "B.Sc. (Actuarial Science) (Hons./Hons. with Research)",
+    "B.Sc. (Agri) (Hons./Hons. with Research)",
+    "B.Sc. (Anthropology) (Hons./Hons. with Research)",
+    "B.Sc. (BMS) (Hons./Hons. with Research)",
+    "B.Sc. (Biochemistry) (Hons./Hons. with Research)",
+    "B.Sc. (Biotechnology) (Hons./Hons. with Research)",
+    "B.Sc. (Botany) (Hons./Hons. with Research)",
+    "B.Sc. (CP) (Hons./Hons. with Research)",
+    "B.Sc. (Chemistry) (Hons./Hons. with Research)",
+    "B.Sc. (Environmental Science) (Hons./Hons. with Research)",
+    "B.Sc. (Forensic Sciences) (Hons./Hons. with Research)",
+    "B.Sc. (Forestry) (Hons./Hons. with Research)",
+    "B.Sc. (GI)",
+    "B.Sc. (Gen) (Hons./Hons. with Research)",
+    "B.Sc. (Geo-Informatics) (Hons./Hons. with Research)",
+    "B.Sc. (Geology) (Hons./Hons. with Research)",
+    "B.Sc. (H) - Anthropology",
+    "B.Sc. (H) - FS",
+    "B.Sc. (H) - MB",
+    "B.Sc. (H) - MBT",
+    "B.Sc. (H) - Marine Science",
+    "B.Sc. (H) - Mathematics",
+    "B.Sc. (H) - Neurosciences",
+    "B.Sc. (H) - Physics",
+    "B.Sc. (H) - Zoology",
+    "B.Sc. (H) BT + MBA (Dual)",
+    "B.Sc. (H) BT - Intl",
+    "B.Sc. (H) Life Sc.",
+    "B.Sc. (H)-BT",
+    "B.Sc. (H) - Yoga",
+    "B.Sc. (IT)",
+    "B.Sc. (International)",
+    "B.Sc. (Life Science) (Hons./Hons. with Research)",
+    "B.Sc. (MLT) (Hons./Hons. with Research)",
+    "B.Sc. (MP)",
+    "B.Sc. (Marine Science) (Hons./Hons. with Research)",
+    "B.Sc. (Mathematics) (Hons./Hons. with Research)",
+    "B.Sc. (Med. Microbio. and Immu.) (Hons./Hons. with Research)",
+    "B.Sc. (Medical Biotechnology) (Hons./Hons. with Research)",
+    "B.Sc. (Medical Physiology) (Hons./Hons. with Research)",
+    "B.Sc. (Microbiology) (Hons./Hons. with Research)",
+    "B.Sc. (N&D) (Hons./Hons. with Research)",
+    "B.Sc. (Nanoscience) (Hons./Hons. with Research)",
+    "B.Sc. (Neurosciences) (Hons./Hons. with Research)",
+    "B.Sc. (PFTT) (Hons./Hons. with Research)",
+    "B.Sc. (Physics) (Engg Phy / SC Phy) (Hons./Hons. with Research)",
+    "B.Sc. (Yoga) (Hons./Hons. with Research)",
+    "B.Sc. (Zoology) (Hons./Hons. with Research)",
+    "B.Sc. + M.Sc. - Biotech (Dual)",
+    "B.Sc. - (IT) (AI&DS / NS / P&SE / GD&D / MAD) (Hons./Hons. with Research)",
+    "B.Sc. Cli. Psy. (H)",
+    "B.Sc. Physics (RT) (Hons./Hons. with Research)",
+    "B.Tech (AE)",
+    "B.Tech (AME)",
+    "B.Tech (AME) for WP (PT)",
+    "B.Tech (ANE)",
+    "B.Tech (Avionics)",
+    "B.Tech (BI)",
+    "B.Tech (BT)",
+    "B.Tech (BT) - Intl",
+    "B.Tech (CE)",
+    "B.Tech (CS & BS)",
+    "B.Tech (CSE)",
+    "B.Tech (CSE) - 3C",
+    "B.Tech (Defence Tech)",
+    "B.Tech (ECE)",
+    "B.Tech (EEE)",
+    "B.Tech (EL&CE)",
+    "B.Tech (FT)",
+    "B.Tech (IT)",
+    "B.Tech (International)",
+    "B.Tech (ME)",
+    "B.Tech (NST)",
+    "B.Tech (NT)",
+    "B.Tech CSE (Data Science)",
+    "B.Tech CSE  (IoT and Cyber Sec. inc BCT)",
+    "B.Tech EE (VLSI Des and Tech)",
+    "B.Tech(CSE-Intl)",
+    "B.Tech. (AI)",
+    "B.Tech. (BT) - 3C",
+    "B.Tech. (CS&SS)",
+    "B.Tech.(Mechatronics)",
+    "BA (J&MC)",
+    "BA (J&MC) - 3C",
+    "BBA",
+    "BBA (AI)",
+    "BBA (AI) (Hons./Hons. with Research)",
+    "BBA (BD)",
+    "BBA (BD) (Hons./Hons. with Research)",
+    "BBA (BFS&I) (Hons./Hons. with Research)",
+    "BBA (BFSI)",
+    "BBA (BI&DA)",
+    "BBA (BI&DA) (Hons./Hons. with Research)",
+    "BBA (DM)",
+    "BBA (DM) (Hons./Hons. with Research)",
+    "BBA (FBE)",
+    "BBA (FBE) (Hons./Hons. with Research)",
+    "BBA (FS&M)",
+    "BBA (FS&M) (Hons./Hons. with Research)",
+    "BBA (HM) (Hons./Hons. with Research)",
+    "BBA (Healthcare Mgmt)",
+    "BBA (Hons./Hons. with Research)",
+    "BBA (IB)",
+    "BBA (IB) (Hons./Hons. with Research)",
+    "BBA (IBAI)",
+    "BBA (IBAI) (Hons./Hons. with Research)",
+    "BBA (IBAI) - 3C",
+    "BBA (IBAI) - Intl",
+    "BBA (M&S)",
+    "BBA (M&S) (Hons./Hons. with Research)",
+    "BBA (TM)",
+    "BBA (TM) (Hons./Hons. with Research)",
+    "BBA - 3C",
+    "BBA LL.B. (H)",
+    "BBA(Intl)",
+    "BBE",
+    "BCA",
+    "BCA (Hons./Hons. with Research)",
+    "BCA + MCA (Dual)",
+    "BFA",
+    "BFA (Animation)",
+    "BFA (VC)",
+    "BOT",
+    "BPA - (Tabla)",
+    "BPA - Hindustani Music (Vocal)",
+    "BPA - Instrumental Music (Sitar/Violin)",
+    "BPES",
+    "BPT",
+    "BSW",
+    "BSW (Hons./Hons. with Research)",
+    "Bachelor of Hotel Management",
+    "C.C.C.G",
+    "Certificate (PC&VC)",
+    "Certificate (Photography)",
+    "Certificate Course (ELP&SH)",
+    "D.El.Ed.",
+    "DCR",
+    "DHO",
+    "Diploma (Clinical Acupuncture)",
+    "Integrated B.A. B.Ed. Special Education",
+    "Integrated B.Com. B.Ed. Special Education",
+    "Integrated B.Sc. B.Ed. Special Education",
+    "Intg B.A. B.Ed. Spl. Ed. (Intellectual Disability - Middle Stage)",
+    "Intg B.Tech (AE) - M.Tech (Avionics)",
+    "Intg B.Tech (AME) - M.Tech (EVT)",
+    "Intg B.Tech (CE) - MBA",
+    "Intg B.Tech (CSE) - MBA",
+    "Intg B.Tech (ECE) - MBA",
+    "Intg B.Tech (ME) - M.Tech (AME)",
+    "Intg B.Tech (ME) - MBA",
+    "Intg B.Tech - M.Tech (AE)",
+    "Intg B.Tech - M.Tech (BT)",
+    "Intg B.Tech - M.Tech (Defence Tech)",
+    "Intg B.Tech - M.Tech (NS&T)",
+    "Intg B.Tech - M.Tech (NT)",
+    "Intg BA-MA (Cli Psy)",
+    "Intg BBA-MBA",
+    "Intg BBA-MBA (IB)",
+    "Intg M.Sc (BT)- Ph.D. (BT)",
+    "Intg M.Sc. (NSR) - M.Tech (NT)",
+    "Intgd B.Ed. M. Ed. - Spl Edu (ID)",
+    "Intgd B.Ed. M. Ed. - Spl Edu (SLD)",
+    "LL.B (H)",
+    "LLM (BL)",
+    "LLM (CB&IL)",
+    "LLM (CL&CS)",
+    "LLM (CL)",
+    "LLM (Crim. L)",
+    "LLM (FL)",
+    "LLM (HRts)",
+    "LLM (IP)",
+    "LLM (ITEL)",
+    "LLM (TL)",
+    "M. A. (A&MM)",
+    "M. A. (PR&EM)",
+    "M. Des. (FT)",
+    "M. Pharm (PP&PM)",
+    "M. Phil (ClI Psy)",
+    "M.A. (App Psy)",
+    "M.A. (App Psy) (1Yr)",
+    "M.A. (Applied Linguistics)",
+    "M.A. (Cli Psy)",
+    "M.A. (Cli Psy) (1Yr)",
+    "M.A. (Cli Psy) - RCI Regulated",
+    "M.A. (Coun Psy)",
+    "M.A. (Coun Psy) (1Yr)",
+    "M.A. (D&SS)",
+    "M.A. (Dvpt St.)",
+    "M.A. (Eco)",
+    "M.A. (English)",
+    "M.A. (English) (1Yr)",
+    "M.A. (FT&WS)",
+    "M.A. (GDD)",
+    "M.A. (Gender Studies)",
+    "M.A. (Geography)",
+    "M.A. (History)",
+    "M.A. (IR)",
+    "M.A. (IR) (1Yr)",
+    "M.A. (IR) - 3C",
+    "M.A. (OP)",
+    "M.A. (OP) (1Yr)",
+    "M.A. (PA)",
+    "M.A. (Pol Sc)",
+    "M.A. (Sanskrit)",
+    "M.A. (Sociology)",
+    "M.A. (VEA&C)",
+    "M.A.(PPG)",
+    "M.Arch.",
+    "M.C.A.",
+    "M.Com",
+    "M.Com. (Fin./Mktg/HR)",
+    "M.Ed.",
+    "M.Ed. - Special Education (LD)",
+    "M.Ed. - Spl.Edu. (ASD)",
+    "M.Ed. Special Education (ID)",
+    "M.I.D.",
+    "M.P. Ed.",
+    "M.Pharm (DRA)",
+    "M.Pharm (IP)",
+    "M.Pharm (PA)",
+    "M.Pharm (PC)",
+    "M.Pharm (PRA)",
+    "M.Pharm (Pharmaceutics)",
+    "M.Pharm (Pharmacology)",
+    "M.Plan (Urban Planning)",
+    "M.Sc (AC)",
+    "M.Sc (AM)",
+    "M.Sc (AP)",
+    "M.Sc. ( GIS&RS)",
+    "M.Sc. (AG)",
+    "M.Sc. (AI & DA)",
+    "M.Sc. (AS)",
+    "M.Sc. (Ag.) - AE&C",
+    "M.Sc. (Agri) Agronomy",
+    "M.Sc. (Anthro)",
+    "M.Sc. (BI)",
+    "M.Sc. (BT - Intl)",
+    "M.Sc. (BT)",
+    "M.Sc. (BT) (1Yr)",
+    "M.Sc. (Biochem)",
+    "M.Sc. (CC & GT)",
+    "M.Sc. (CF & CS)",
+    "M.Sc. (Clinical Embryology)",
+    "M.Sc. (DS)",
+    "M.Sc. (EHSafety&M)",
+    "M.Sc. (EVS)",
+    "M.Sc. (F&N)",
+    "M.Sc. (FS)",
+    "M.Sc. (FS) (1Yr)",
+    "M.Sc. (FT)",
+    "M.Sc. (Forestry)",
+    "M.Sc. (Genome Engg)",
+    "M.Sc. (HCI)",
+    "M.Sc. (Horticulture (PHT)",
+    "M.Sc. (IT)",
+    "M.Sc. (Immunology)",
+    "M.Sc. (MB)",
+    "M.Sc. (MB) (1Yr)",
+    "M.Sc. (MCB)",
+    "M.Sc. (MMB)",
+    "M.Sc. (MP)",
+    "M.Sc. (MSM)",
+    "M.Sc. (Marine Sc)",
+    "M.Sc. (Med Phy)",
+    "M.Sc. (Molecular Chemistry)",
+    "M.Sc. (Nanomedicine)",
+    "M.Sc. (Nanosc by Research)",
+    "M.Sc. (Neurosc)",
+    "M.Sc. (Neurosc) (1Yr)",
+    "M.Sc. (Operations Res.)",
+    "M.Sc. (PMB)",
+    "M.Sc. (SC&RB)",
+    "M.Sc. (Virology)",
+    "M.Sc. (Yoga)",
+    "M.Sc. Chemistry (Org./Inorg./Phy.)",
+    "M.Sc. Physics (Astrophy./QM/P&QO/MS/NP)",
+    "M.Sc. Physics (RT)",
+    "M.Sc. QT (QC/Ss/M&D)",
+    "M.Sc.(Wildlife Sc)",
+    "M.Stat.",
+    "M.Tech (AE)",
+    "M.Tech (AI)",
+    "M.Tech (Avionics)",
+    "M.Tech. (CS&E)",
+    "M.Tech. (CSE)-Wd",
+    "M.Tech. (Cyber Sec.)",
+    "M.Tech. (Data Sc)",
+    "M.Tech. (Defence Tech)",
+    "M.Tech. (EST)",
+    "M.Tech. (EVT)",
+    "M.Tech. (EVT) for WP",
+    "M.Tech. (Environ Engg)",
+    "M.Tech. (Food Tech)",
+    "M.Tech. (GI& RS)",
+    "M.Tech. (S T & In)",
+    "M.Tech. (T&FE)",
+    "M.Tech. (TSE)",
+    "M.Tech. (TSE)-Wd",
+    "M.Tech. (VLSI)",
+    "M.Tech. (WT&M)",
+    "M.Tech. - Nuclear Sc. & Tech",
+    "M.Tech.(Automobile Engg)",
+    "M.Tech.(NT)",
+    "M.Tech.(Struc Engg)",
+    "M.Tech.(Struc Engg)-Wd",
+    "MA (J&MC)",
+    "MA (J&MC) (1Yr)",
+    "MBA",
+    "MBA (A&FB)",
+    "MBA (BA)",
+    "MBA (BFS&I)",
+    "MBA (BIDA)",
+    "MBA (Digital Marketing)",
+    "MBA (Entrep)",
+    "MBA (FM)",
+    "MBA (Fin)",
+    "MBA (HM)",
+    "MBA (HR)",
+    "MBA (IB)",
+    "MBA (IBAI)",
+    "MBA (L&SCM)",
+    "MBA (M&S)",
+    "MBA (MM)",
+    "MBA (NRSD)",
+    "MBA - 3C",
+    "MBA(International)",
+    "MBE",
+    "MFA (AA)",
+    "MFA (P)",
+    "MFA (VC)",
+    "MHA",
+    "MPH",
+    "MPT (Ortho/Neuro/Pedi./SM/CP)",
+    "MSW",
+    "MTTM",
+    "MUD",
+    "MoT (Neuro/Geri./Pedi.)",
+    "PGD (CCM)",
+    "PGD (CM)",
+    "PGD (DM)",
+    "PGD (EIAA)",
+    "PGD (GRA)",
+    "PGD (LBM)",
+    "PGD (MFT)",
+    "PGD (R DNA T&GE)",
+    "PGD - Actg",
+    "PGD - CV&I",
+    "PGD(PP)",
+    "PGDCP",
+    "PGDPO",
+    "PGDYT",
+    "Ph. D in Architecture & Planning",
+    "Ph. D in Architecture & Planning (Part Time)",
+    "Ph. D. (AE)",
+    "Ph. D. (AE) - PT",
+    "Ph. D. (Bioinformatics)",
+    "Ph. D. (Bioinformatics) - PT",
+    "Ph. D. in Microbial Technology",
+    "Ph.D (Intl. Rlts)",
+    "Ph.D (Intl. Rlts) - PT",
+    "Ph.D (Sociology)",
+    "Ph.D (Sociology) - Part Time",
+    "Ph.D - Foods and Nutrition",
+    "Ph.D - Foods and Nutrition - Part Time",
+    "Ph.D in AI",
+    "Ph.D in AI (Part Time)",
+    "Ph.D in Agriculture",
+    "Ph.D in Agriculture (Part Time)",
+    "Ph.D in Anthropology",
+    "Ph.D in Anthropology (Part Time)",
+    "Ph.D in Biosensors - FT",
+    "Ph.D in Biosensors - PT",
+    "Ph.D in Chemistry",
+    "Ph.D in Chemistry (Part Time)",
+    "Ph.D in Commerce",
+    "Ph.D in Commerce (Part Time)",
+    "Ph.D in DF&NM",
+    "Ph.D in DF&NM - PT",
+    "Ph.D in EHS",
+    "Ph.D in EHS (Part Time)",
+    "Ph.D in Education",
+    "Ph.D in Education (Part Time)",
+    "Ph.D in English",
+    "Ph.D in English (Part Time)",
+    "Ph.D in Environmental Sciences",
+    "Ph.D in Environmental Sciences (Part Time)",
+    "Ph.D in Finance",
+    "Ph.D in Finance (Part Time)",
+    "Ph.D in Food Technology",
+    "Ph.D in Food Technology (Part Time)",
+    "Ph.D in Geo-Informatics and Remote Sensing",
+    "Ph.D in Geo-Informatics and Remote Sensing (Part Time)",
+    "Ph.D in Hospitality",
+    "Ph.D in Hospitality (Part Time)",
+    "Ph.D in Immunology",
+    "Ph.D in Immunology (Part Time)",
+    "Ph.D in Information Technology",
+    "Ph.D in Information Technology - Part Time",
+    "Ph.D in Linguistics and Cognitive Science",
+    "Ph.D in Linguistics and Cognitive Science (Part Time)",
+    "Ph.D in Management",
+    "Ph.D in Management (Part Time)",
+    "Ph.D in Materials and Devices - FT",
+    "Ph.D in Materials and Devices - PT",
+    "Ph.D in Mathematics",
+    "Ph.D in Mathematics (Part Time)",
+    "Ph.D in Microbial Technology (Part Time)",
+    "Ph.D in Nanoscience and Nanotechnology",
+    "Ph.D in Nanoscience and Nanotechnology (Part Time)",
+    "Ph.D in Natural Product Chemistry",
+    "Ph.D in Natural Product Chemistry (Part Time)",
+    "Ph.D in Pharmaceutical Sciences",
+    "Ph.D in Pharmaceutical Sciences (Part Time)",
+    "Ph.D in Physical Education",
+    "Ph.D in Physical Education (Part Time)",
+    "Ph.D in Physics",
+    "Ph.D in Physics (Part Time)",
+    "Ph.D in Physiotherapy",
+    "Ph.D in Physiotherapy (Part Time)",
+    "Ph.D in Psychology (Part Time)",
+    "Ph.D in Renewable and Alternate Energy - FT",
+    "Ph.D in Renewable and Alternate Energy - PT",
+    "Ph.D in Social Work",
+    "Ph.D in Social Work (Part Time)",
+    "Ph.D in Solar Energy - FT",
+    "Ph.D in Solar Energy - PT",
+    "Ph.D in Tran. Immunology",
+    "Ph.D in Tran. Immunology (Part Time)",
+    "Ph.D in Travel and Tourism",
+    "Ph.D in Travel and Tourism (Part Time)",
+    "Ph.D in Virology",
+    "Ph.D in Virology (Part Time)",
+    "Ph.D. (Automobile Engineering)",
+    "Ph.D. (Automobile Engineering) - PT",
+    "Ph.D. (C&MO)",
+    "Ph.D. (C&MO) - PT",
+    "Ph.D. (Cli Psy)",
+    "Ph.D. (Cli Psy) - PT",
+    "Ph.D. (Competitive Intelligence)",
+    "Ph.D. (Competitive Intelligence) - PT",
+    "Ph.D. (D&SS)",
+    "Ph.D. (D&SS) - PT",
+    "Ph.D. (Defence Tech)",
+    "Ph.D. (Defence Tech) - PT",
+    "Ph.D. (Fashion)",
+    "Ph.D. (Fashion) - PT",
+    "Ph.D. (Fine Arts)",
+    "Ph.D. (Fine Arts) - PT",
+    "Ph.D. (Forestry)",
+    "Ph.D. (Forestry) - PT",
+    "Ph.D. (GPP&L)",
+    "Ph.D. (GPP&L) - PT",
+    "Ph.D. (Genomics)",
+    "Ph.D. (Genomics) - PT",
+    "Ph.D. (Geography) - PT",
+    "Ph.D. (History)",
+    "Ph.D. (History) - PT",
+    "Ph.D. (Hospital Administration)",
+    "Ph.D. (Hospital Administration) - PT",
+    "Ph.D. (ISM)",
+    "Ph.D. (ISM) - PT",
+    "Ph.D. (Logistics and Supply Chain Management)",
+    "Ph.D. (Logistics and Supply Chain Management) - PT",
+    "Ph.D. (Marine Science)",
+    "Ph.D. (Marine Science) - PT",
+    "Ph.D. (Medi. Phy)",
+    "Ph.D. (Medi. Phy) - PT",
+    "Ph.D. (Medical Microbiology)",
+    "Ph.D. (Medical Microbiology) - PT",
+    "Ph.D. (Molecular Medicine)",
+    "Ph.D. (Molecular Medicine) - PT",
+    "Ph.D. (Molecular Sci & Eng)",
+    "Ph.D. (Molecular Sci & Eng) - PT",
+    "Ph.D. (Nanomedicine)",
+    "Ph.D. (Nanomedicine) - PT",
+    "Ph.D. (Occupational Therapy)",
+    "Ph.D. (Occupational Therapy) - PT",
+    "Ph.D. (PP&G)",
+    "Ph.D. (PP&G) - PT",
+    "Ph.D. (Physiology)",
+    "Ph.D. (Physiology) - PT",
+    "Ph.D. (Public Health)",
+    "Ph.D. (Public Health)- PT",
+    "Ph.D. (SS&T)",
+    "Ph.D. (SS&T) - PT",
+    "Ph.D. (Sanskrit)",
+    "Ph.D. (Sanskrit) - PT",
+    "Ph.D. (Stem Cell Sci & Tech)",
+    "Ph.D. (Stem Cell Sci & Tech) - PT",
+    "Ph.D. (Synthetic Bio. and Genome Engg.)",
+    "Ph.D. (Synthetic Bio. and Genome Engg.) - PT",
+    "Ph.D. (Yoga)",
+    "Ph.D. (Yoga) - PT",
+    "Ph.D. in Artificial Intelligence (After 4YrsUG)",
+    "Ph.D. in BT (After 4YrsUG)",
+    "Ph.D. in Biotechnology",
+    "Ph.D. in Biotechnology (Part Time)",
+    "Ph.D. in CC & ES",
+    "Ph.D. in CC & ES (Part Time)",
+    "Ph.D. in CSE",
+    "Ph.D. in CSE (After 4YrsUG)",
+    "Ph.D. in CSE (Part Time)",
+    "Ph.D. in Chem (After 4YrsUG)",
+    "Ph.D. in Civil Engg.",
+    "Ph.D. in Civil Engg. (Part Time)",
+    "Ph.D. in Design",
+    "Ph.D. in Design (Part Time)",
+    "Ph.D. in ECE",
+    "Ph.D. in ECE (Part Time)",
+    "Ph.D. in Economics",
+    "Ph.D. in Economics (Part Time)",
+    "Ph.D. in Electrical Engg.",
+    "Ph.D. in Electrical Engg. (Part Time)",
+    "Ph.D. in Food Technology (After 4YrsUG)",
+    "Ph.D. in Forensic Sciences (After 4YrsUG)",
+    "Ph.D. in Forensic Sciences (Part Time)",
+    "Ph.D. in Geography",
+    "Ph.D. in Horticulture",
+    "Ph.D. in Horticulture (Part Time)",
+    "Ph.D. in Law",
+    "Ph.D. in Law (Part Time)",
+    "Ph.D. in MAE",
+    "Ph.D. in MAE (Part Time)",
+    "Ph.D. in Mass Communication",
+    "Ph.D. in Mass Communication-Part Time",
+    "Ph.D. in Natural Resources & Sustainable Development",
+    "Ph.D. in Natural Resources & Sustainable Development (Part Time)",
+    "Ph.D. in Neurosciences",
+    "Ph.D. in Neurosciences (Part Time)",
+    "Ph.D. in Nuclear Science and Technology",
+    "Ph.D. in Nuclear Science and Technology (Part Time)",
+    "Ph.D. in Political Science",
+    "Ph.D. in Political Science (Part Time)",
+    "Ph.D. in Psychology",
+    "Ph.D. in Spl. Edu.",
+    "Ph.D. in Spl. Edu. (Part Time)",
+    "Ph.D. in Statistics",
+    "Ph.D. in Statistics (Part Time)",
+    "Ph.D. in Wildlife Sciences",
+    "Ph.D. in Wildlife Sciences (Part Time)",
+    "Ph.D.(FS)",
+    "Prof. Cer. Cou. (DA)",
+    "Prof. Dip. (CP)",
+    "Psy. D. (Cl. Psy.)",
+    "Psy. D. (Cl. Psy.) - L"
+  ],
+  "synced_with_active_programs": true
+}

@@ -1,0 +1,19 @@
+apiVersion : apps/v1
+kind: Deployment
+metadata:
+  name: amitychatbotstudentcouncil 
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: amitychatbotstudentcouncil
+  template:
+    metadata:
+      labels:
+        app: amitychatbotstudentcouncil 
+    spec:
+      containers:
+        - name: amitychatbotstudentcouncil 
+          image: amityairegistry-gbb4ehech0dsbfbh.azurecr.io/amitychatbotstudentcouncil
+          ports:
+          - containerPort: 80

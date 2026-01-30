@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Test Student",
+    "email": "test@example.com",
+    "phone": "+919876543210",
+    "city": "Delhi",
+    "course_interest": "B.Tech - Computer Science Engineering",
+    "academic_year": "2025-26",
+    "preferred_campus": "Noida Campus",
+    "message": "Test inquiry",
+    "inquiry_id": "AMT_20251003_152725_491",
+    "submission_method": "api_form",
+    "submission_timestamp": "2025-10-03T15:27:25.491156",
+    "status": "new_inquiry",
+    "data_version": "api_v1.0",
+    "collected_via": "UniBot API"
+  }
+]

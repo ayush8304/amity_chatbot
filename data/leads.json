@@ -1,0 +1,67 @@
+{
+  "leads": {
+    "+5528845424": {
+      "created_at": "2025-10-28T08:08:26+00:00",
+      "email": "mehul@gmail.com",
+      "events": [
+        {
+          "ts": "2025-10-28T08:08:26+00:00",
+          "type": "create"
+        }
+      ],
+      "name": "Mehul",
+      "phone": "+5528845424",
+      "updated_at": "2025-10-28T08:08:26+00:00",
+      "visits": 1
+    },
+    "+5528845454": {
+      "created_at": "2025-10-28T08:07:02+00:00",
+      "email": "ayush@gmail.com",
+      "events": [
+        {
+          "ts": "2025-10-28T08:07:02+00:00",
+          "type": "create"
+        },
+        {
+          "ts": "2025-10-28T08:07:37+00:00",
+          "type": "update"
+        }
+      ],
+      "name": "Ayush Raaaman",
+      "phone": "+5528845454",
+      "updated_at": "2025-10-28T08:07:37+00:00",
+      "visits": 2
+    },
+    "+919574531441": {
+      "created_at": "2025-10-28T08:09:46+00:00",
+      "email": "like@gmail.com",
+      "events": [
+        {
+          "ts": "2025-10-28T08:09:46+00:00",
+          "type": "create"
+        }
+      ],
+      "name": "Ayush Raman",
+      "phone": "+919574531441",
+      "updated_at": "2025-10-28T08:09:46+00:00",
+      "visits": 1
+    },
+    "0987654321": {
+      "created_at": "2025-10-28T09:35:22+00:00",
+      "email": "df@ma.co",
+      "events": [
+        {
+          "ts": "2025-10-28T09:35:22+00:00",
+          "type": "create"
+        }
+      ],
+      "name": "Gho",
+      "phone": "0987654321",
+      "updated_at": "2025-10-28T09:35:22+00:00",
+      "visits": 1
+    }
+  },
+  "meta": {
+    "version": 1
+  }
+}

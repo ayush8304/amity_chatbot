@@ -1,0 +1,74 @@
+# ==============================================
+# Azure DevOps Pipeline - Build & Deploy to AKS
+# ==============================================
+
+trigger:
+  branches:
+    include:
+      - dev
+
+pr: none
+
+variables:
+- group: aks-deploy-vars
+- name: IMAGE_TAG
+  value: $(Build.BuildId)
+- name: IMAGE_NAME
+  value: $(ACR_LOGIN_SERVER)/$(SERVICE_NAME):$(IMAGE_TAG)
+
+jobs:
+- job: Deploy
+  displayName: "Build & Deploy to AKS"
+  pool:
+    vmImage: ubuntu-latest
+
+  steps:  
+  # Step 1: Free up disk space
+  - script: |
+      wget https://raw.githubusercontent.com/apache/flink/02d30ace69dc18555a5085eccf70ee884e73a16e/tools/azure-pipelines/free_disk_space.sh
+      sudo chmod +x free_disk_space.sh
+      sudo ./free_disk_space.sh
+    displayName: "Free Disk Space"
+
+  # Step 2: Checkout repo
+  - checkout: self
+    displayName: "Checkout Repository"
+
+  # Step 3: Login to ACR
+  - task: Docker@2
+    displayName: "Login to Azure Container Registry"
+    inputs:
+      command: login
+      containerRegistry: '$(ACR_SERVICE_CONNECTION)'
+
+  # Step 4: Build & Push image
+  - task: Docker@2
+    name: BuildPush
+    displayName: "Build and Push Docker Image"
+    inputs:
+      command: buildAndPush
+      repository: '$(SERVICE_NAME)'
+      dockerfile: '**/Dockerfile'
+      containerRegistry: '$(ACR_SERVICE_CONNECTION)'
+      tags: |
+        $(IMAGE_TAG)
+
+  # Step 5: Fill the deployment variables
+  - script: |
+      BRANCH_NAME=$(Build.SourceBranchName)
+      echo "Using IMAGE=$(IMAGE_NAME)"
+      sed -i "s/\$SERVICE_NAME/$(SERVICE_NAME)/g" deploy.yaml
+      sed -i "s/\$BRANCH_NAME/$BRANCH_NAME/g" deploy.yaml
+      sed -i "s/\$NAMESPACE/$(NAMESPACE)/g" deploy.yaml
+      sed -i "s|\$IMAGE|$(IMAGE_NAME)|g" deploy.yaml
+      cat deploy.yaml
+    displayName: "Fill Deployment Variables"
+
+  # Step 6: Deploy to AKS
+  - task: KubernetesManifest@1
+    displayName: "Deploy to AKS"
+    inputs:
+      kubernetesServiceConnection: '$(K8S_SERVICE_CONNECTION)'
+      namespace: '$(NAMESPACE)'
+      manifests: |
+        deploy.yaml

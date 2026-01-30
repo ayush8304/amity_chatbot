@@ -1,0 +1,60 @@
+# Python-related
+*.pyc
+*.pyo
+__pycache__/
+*/__pycache__/
+*/*/__pycache__/
+*/*/*/__pycache__/
+env/
+.venv/
+venv/
+*.env
+.env2
+*.db
+
+# IDE/editor files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Database files
+*.sqlite3
+
+# Docker-related files
+*.log
+*.pid
+docker-compose.override.yml
+
+
+
+# Cache or temporary files
+*.log
+*.tmp
+
+log.txt
+
+
+# Ayush files
+/am_cb_env
+/response_eval
+/amity_cb_env
+
+
+# Mehul files
+/chat_env
+/Response Eval
+/test _db_execution
+test.py
+
+#Ruchika files
+amity_chatbot_venv/
+tests/__pycache__/
+tests/test_nsfw_responses.py
+tempCodeRunnerFile.py
+OTP_SETUP_GUIDE.md
+test_redis.py
+verify_redis_data.py
+services/test_otp.py
+verify_otp_storage.py
+/data/st_data.csv

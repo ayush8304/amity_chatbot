@@ -1,0 +1,17 @@
+.github
+.conda
+/am_cb_env
+.am_cb_env
+/chat_env
+
+
+#useful commands
+# docker system prune -a --volumes
+# docker build -t ask_guru:latest .
+# docker run --rm --env-file .env2 -p 8000:8000 ask_guru:latest
+# docker run --rm --env-file .env2 -p 8000:8000 -it --entrypoint /bin/bash ask_guru:latest
+#docker run -p 6333:6333 -v ~/qdrant_storage:/qdrant/storage:z qdrant/qdrant
+
+#docker-compose up --build
+
+
