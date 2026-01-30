@@ -978,8 +978,8 @@ if __name__ == "__main__":
     # Get Azure OpenAI credentials from environment
     azure_endpoint = os.getenv("AZURE_OPENAI_ENDPOINT")
     azure_api_key = os.getenv("AZURE_OPENAI_KEY")
-    model_deployment = os.getenv("AZURE_OPENAI_DEPLOYMENT", "gpt-5-mini")
-    api_version = os.getenv("AZURE_OPENAI_API_VERSION", "2025-04-01-preview")
+    model_deployment = os.getenv("AZURE_OPENAI_DEPLOYMENT")
+    api_version = os.getenv("AZURE_OPENAI_API_VERSION")
     
     if not azure_endpoint or not azure_api_key:
         print("  Error: AZURE_OPENAI_ENDPOINT and AZURE_OPENAI_KEY must be set in environment variables")
